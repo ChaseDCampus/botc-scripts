@@ -33,7 +33,7 @@
     "id": "notary",
     "name": "Notary",
     "team": "loric",
-    "ability": "Something bad might happen to whoever is most responsible for the death of the Wraith.",
+    "ability": "Something bad might happen to the good player most responsible for the death of the Wraith.",
     "flavor": "It isn't done with you. It was never done with you.",
     "firstNight": 0,
     "otherNight": 0,
