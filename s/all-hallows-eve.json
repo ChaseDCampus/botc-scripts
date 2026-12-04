@@ -16,6 +16,7 @@
       "trickortreaterallhallowseve",
       "partyhostallhallowseve",
       "cornmazeallhallowseve",
+      "guiseroneoffcharacters",
       "dawn"
     ],
     "otherNight": [
@@ -37,6 +38,7 @@
       "cornmazeallhallowseve",
       "batallhallowseve",
       "doorbellallhallowseve",
+      "guiseroneoffcharacters",
       "dawn"
     ]
   },
@@ -522,6 +524,21 @@
     "reminders": [
       "Watched"
     ],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
+    "id": "guiseroneoffcharacters",
+    "name": "Guiser",
+    "team": "loric",
+    "ability": "Each night, the Demon chooses a player: they choose trick or treat. If trick, something bad happens to another player. If treat, something good happens to them.",
+    "image": "https://chasedcampus.github.io/botc-scripts/i/all-hallows-eve/guiser.png?v=1796423748",
+    "flavor": "Give us a treat, or we will play a trick.",
+    "firstNight": 11,
+    "otherNight": 18,
+    "firstNightReminder": "The Demon points at a player. Wake that player: they choose trick (thumbs down) or treat (thumbs up). If trick, choose another player: something bad happens to them. If treat, something good happens to the chosen player.",
+    "otherNightReminder": "The Demon points at a player. Wake that player: they choose trick (thumbs down) or treat (thumbs up). If trick, choose another player: something bad happens to them. If treat, something good happens to the chosen player.",
+    "reminders": [],
     "remindersGlobal": [],
     "setup": false
   }
