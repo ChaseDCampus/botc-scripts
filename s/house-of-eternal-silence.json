@@ -9,7 +9,6 @@
       "dusk",
       "minioninfo",
       "demoninfo",
-      "tombhouseofeternalsilence",
       "lotushouseofeternalsilence",
       "miragehouseofeternalsilence",
       "flutehouseofeternalsilence",
@@ -24,6 +23,7 @@
     ],
     "otherNight": [
       "dusk",
+      "tombhouseofeternalsilence",
       "lotushouseofeternalsilence",
       "urnhouseofeternalsilence",
       "ankhhouseofeternalsilence",
@@ -57,7 +57,7 @@
       "https://chasedcampus.github.io/botc-scripts/i/house-of-eternal-silence/scribehouseofeternalsilence_flip.png?v=1793464909"
     ],
     "flavor": "They etched truth into stone so the living would not forget — even when truth whispered lies.",
-    "firstNight": 9,
+    "firstNight": 8,
     "otherNight": 0,
     "firstNightReminder": "Point to 3 players, 2 of whom share an alignment.",
     "otherNightReminder": "",
@@ -75,8 +75,8 @@
       "https://chasedcampus.github.io/botc-scripts/i/house-of-eternal-silence/glyphhouseofeternalsilence_flip.png?v=1793464908"
     ],
     "flavor": "Though silent, the mark speaks. One word is all it takes to disturb the balance.",
-    "firstNight": 11,
-    "otherNight": 18,
+    "firstNight": 10,
+    "otherNight": 19,
     "firstNightReminder": "The Glyph chooses a player: show one meaningful word from that character's flavor text.",
     "otherNightReminder": "The Glyph chooses a player: show one meaningful word from that character's flavor text.",
     "reminders": [],
@@ -93,8 +93,8 @@
       "https://chasedcampus.github.io/botc-scripts/i/house-of-eternal-silence/scarabhouseofeternalsilence_flip.png?v=1793464908"
     ],
     "flavor": "It watches quietly beneath the sand, stirring only when danger shifts the wind.",
-    "firstNight": 10,
-    "otherNight": 17,
+    "firstNight": 9,
+    "otherNight": 18,
     "firstNightReminder": "The Scarab chooses a player. Nod if any other ability chose them tonight.",
     "otherNightReminder": "The Scarab chooses a player. Nod if any other ability chose them tonight.",
     "reminders": [],
@@ -111,8 +111,8 @@
       "https://chasedcampus.github.io/botc-scripts/i/house-of-eternal-silence/embalmerhouseofeternalsilence_flip.png?v=1793464908"
     ],
     "flavor": "They sealed the body in stillness — so it could not rise before the spirit was ready.",
-    "firstNight": 8,
-    "otherNight": 7,
+    "firstNight": 7,
+    "otherNight": 8,
     "firstNightReminder": "The Embalmer chooses a player: mark them EMBALMED.",
     "otherNightReminder": "The Embalmer chooses a player: mark them EMBALMED.",
     "reminders": [
@@ -131,8 +131,8 @@
       "https://chasedcampus.github.io/botc-scripts/i/house-of-eternal-silence/sphynxhouseofeternalsilence_flip.png?v=1793464908"
     ],
     "flavor": "Their riddle has no answer — only paths, and each leads to another truth.",
-    "firstNight": 12,
-    "otherNight": 19,
+    "firstNight": 11,
+    "otherNight": 20,
     "firstNightReminder": "The Sphynx chooses a player. Show an in-play character if they're good, a not-in-play character if evil.",
     "otherNightReminder": "The Sphynx chooses a player. Show an in-play character if they're good, a not-in-play character if evil.",
     "reminders": [],
@@ -149,8 +149,8 @@
       "https://chasedcampus.github.io/botc-scripts/i/house-of-eternal-silence/seerhouseofeternalsilence_flip.png?v=1793464908"
     ],
     "flavor": "They watched the shadows move in circles, and read truth in their turning.",
-    "firstNight": 13,
-    "otherNight": 20,
+    "firstNight": 12,
+    "otherNight": 21,
     "firstNightReminder": "Point clockwise or anti-clockwise toward the closest player who woke tonight.",
     "otherNightReminder": "Point clockwise or anti-clockwise toward the closest player who woke tonight.",
     "reminders": [],
@@ -168,7 +168,7 @@
     ],
     "flavor": "With sacred breath, they call the spirit back. But only until the sun sets.",
     "firstNight": 0,
-    "otherNight": 3,
+    "otherNight": 4,
     "firstNightReminder": "",
     "otherNightReminder": "The Ankh chooses a dead player: mark them RESTORED.",
     "reminders": [
@@ -205,8 +205,8 @@
       "https://chasedcampus.github.io/botc-scripts/i/house-of-eternal-silence/lotushouseofeternalsilence_flip.png?v=1793464908"
     ],
     "flavor": "In perfect stillness, it bloomed — a single moment between peace and ruin.",
-    "firstNight": 4,
-    "otherNight": 1,
+    "firstNight": 3,
+    "otherNight": 2,
     "firstNightReminder": "The Lotus may choose 3 players. If exactly one is evil, mark them STILL.",
     "otherNightReminder": "The Lotus may choose 3 players. If exactly one is evil, mark them STILL.",
     "reminders": [
@@ -227,7 +227,7 @@
     ],
     "flavor": "Empty in form, full in spirit. Those they choose inherit what once was lost.",
     "firstNight": 0,
-    "otherNight": 8,
+    "otherNight": 9,
     "firstNightReminder": "",
     "otherNightReminder": "The Vessel may choose a player with no ability. Give them a not-in-play Townsfolk ability: mark FILLED and wake them to show it.",
     "reminders": [
@@ -241,16 +241,16 @@
     "id": "obeliskhouseofeternalsilence",
     "name": "Obelisk",
     "team": "townsfolk",
-    "ability": "Once per game, during the day, guess how many Obelisks sit between you and the closest evil player. If correct, you learn their character. [+0 to +2 Obelisks. 1 of the extras is evil]",
+    "ability": "Once per game, guess how many Obelisks are between you and the closest evil. If correct, learn their character. [+0 to +2 Obelisks. 1 of the extras is evil]",
     "image": [
       "https://chasedcampus.github.io/botc-scripts/i/house-of-eternal-silence/obeliskhouseofeternalsilence.png?v=1793464908",
       "https://chasedcampus.github.io/botc-scripts/i/house-of-eternal-silence/obeliskhouseofeternalsilence_flip.png?v=1793464909"
     ],
     "flavor": "It stands unmoving, but those who speak its number awaken the silence beneath.",
     "firstNight": 0,
-    "otherNight": 16,
+    "otherNight": 17,
     "firstNightReminder": "",
-    "otherNightReminder": "If the Obelisk guessed correctly today, show the closest evil player's character token.",
+    "otherNightReminder": "If the Obelisk guessed correctly since the last night, show the closest evil player's character token.",
     "reminders": [
       "No Ability",
       "Evil"
@@ -275,7 +275,7 @@
     ],
     "flavor": "Their voice was calm, their vision clouded — but they held the names of the chosen in their heart.",
     "firstNight": 0,
-    "otherNight": 15,
+    "otherNight": 16,
     "firstNightReminder": "",
     "otherNightReminder": "If the Priest publicly chose 5 players on day 1, show 2 of their character tokens and 1 not-in-play character token, shuffled.",
     "reminders": [
@@ -407,8 +407,8 @@
       "https://chasedcampus.github.io/botc-scripts/i/house-of-eternal-silence/flutehouseofeternalsilence_flip.png?v=1793464908"
     ],
     "flavor": "Their presence was a mirror — flawless, until it shattered under weight.",
-    "firstNight": 6,
-    "otherNight": 5,
+    "firstNight": 5,
+    "otherNight": 6,
     "firstNightReminder": "The Flute chooses a player: mark them CHARMED.",
     "otherNightReminder": "The Flute chooses a player: mark them CHARMED.",
     "reminders": [
@@ -428,8 +428,8 @@
       "https://chasedcampus.github.io/botc-scripts/i/house-of-eternal-silence/sarcophagushouseofeternalsilence_flip.png?v=1793464909"
     ],
     "flavor": "Stone keeps its secrets, and its occupants, longer than anyone expects.",
-    "firstNight": 7,
-    "otherNight": 6,
+    "firstNight": 6,
+    "otherNight": 7,
     "firstNightReminder": "The Sarcophagus chooses a dead player: mark them SEALED.",
     "otherNightReminder": "The Sarcophagus chooses a dead player: mark them SEALED. If the Sarcophagus died today for the first time, they come back to life at dawn.",
     "reminders": [
@@ -449,8 +449,8 @@
       "https://chasedcampus.github.io/botc-scripts/i/house-of-eternal-silence/miragehouseofeternalsilence_flip.png?v=1793464908"
     ],
     "flavor": "Coiled in waiting, it strikes not the enemy — but the one beside them.",
-    "firstNight": 5,
-    "otherNight": 4,
+    "firstNight": 4,
+    "otherNight": 5,
     "firstNightReminder": "The Mirage chooses a good character: place its token as MIRAGE.",
     "otherNightReminder": "The Mirage chooses a good character: place its token as MIRAGE.",
     "reminders": [
@@ -470,7 +470,7 @@
     ],
     "flavor": "It digs up what was buried, twisting it into a lie that speaks as if true.",
     "firstNight": 0,
-    "otherNight": 2,
+    "otherNight": 3,
     "firstNightReminder": "",
     "otherNightReminder": "The Urn chooses a dead player: mark them HAUNTED.",
     "reminders": [
@@ -490,7 +490,7 @@
     ],
     "flavor": "Among the crowd, they smile. But their heart beats to another song.",
     "firstNight": 0,
-    "otherNight": 14,
+    "otherNight": 15,
     "firstNightReminder": "",
     "otherNightReminder": "If the Cultist publicly chose 5 players on day 1, show 2 of their character tokens. The Cultist chooses 1 of the 5: they turn evil; wake them to tell them.",
     "reminders": [
@@ -515,7 +515,7 @@
     ],
     "flavor": "The desert storm has a face, and it wears a smile carved by fire.",
     "firstNight": 0,
-    "otherNight": 10,
+    "otherNight": 11,
     "firstNightReminder": "",
     "otherNightReminder": "The Ma'at chooses a player: they die. If that player was evil, the Ma'at chooses another player: they die. If the Tomb is in play and players are still dead, the Demon instead chooses a dead player: they come back to life.",
     "reminders": [
@@ -536,7 +536,7 @@
     ],
     "flavor": "In the silence between breaths, it devours — not flesh, but light.",
     "firstNight": 0,
-    "otherNight": 12,
+    "otherNight": 13,
     "firstNightReminder": "",
     "otherNightReminder": "The Serpent chooses a player: they die. If they were an Outsider or registered as evil, a good neighbor also dies. If the Tomb is in play and players are still dead, the Demon instead chooses a dead player: they come back to life.",
     "reminders": [
@@ -557,7 +557,7 @@
     ],
     "flavor": "Judge of bones, guide of shadows — he offers no mercy, only balance.",
     "firstNight": 0,
-    "otherNight": 11,
+    "otherNight": 12,
     "firstNightReminder": "",
     "otherNightReminder": "The Anubis chooses 2 players: the first dies; mark the second WEIGHED. If the Tomb is in play and players are still dead, the Demon instead chooses a dead player: they come back to life.",
     "reminders": [
@@ -578,7 +578,7 @@
     ],
     "flavor": "It circles the tombs at night, and what it digs up never stays buried.",
     "firstNight": 0,
-    "otherNight": 9,
+    "otherNight": 10,
     "firstNightReminder": "",
     "otherNightReminder": "The Jackal chooses a player: they die. Or, once per game, a dead player: they come back to life and turn evil (wake them to tell them). If the Tomb is in play and players are still dead, the Demon instead chooses a dead player: they come back to life.",
     "reminders": [
@@ -593,19 +593,19 @@
     "id": "pyramidhouseofeternalsilence",
     "name": "Pyramid",
     "team": "demon",
-    "ability": "Each night*, choose a player: they die. While the Tomb is resurrecting, you may skip resurrecting: if you do, a living player gets false information tonight. [+Tomb]",
+    "ability": "Once per game, at night, you may skip resurrecting: if you do, a living player is poisoned until dusk. [+Tomb]",
     "image": [
       "https://chasedcampus.github.io/botc-scripts/i/house-of-eternal-silence/pyramidhouseofeternalsilence.png?v=1793464909",
       "https://chasedcampus.github.io/botc-scripts/i/house-of-eternal-silence/pyramidhouseofeternalsilence_flip.png?v=1793464908"
     ],
     "flavor": "It never sleeps. Behind its walls, memory, fate, and silence become one.",
     "firstNight": 0,
-    "otherNight": 13,
+    "otherNight": 14,
     "firstNightReminder": "",
-    "otherNightReminder": "The Pyramid chooses a player: they die. While the Tomb is resurrecting, the Pyramid may skip resurrecting; if so, mark a living player FALSE.",
+    "otherNightReminder": "If the Pyramid skipped resurrecting at the Tomb step tonight (once per game), choose a living player: mark them POISONED until dusk. Mark the Pyramid NO ABILITY.",
     "reminders": [
-      "Dead",
-      "False"
+      "Poisoned",
+      "No Ability"
     ],
     "remindersGlobal": [],
     "setup": true
@@ -636,13 +636,13 @@
     "id": "tombhouseofeternalsilence",
     "name": "Tomb",
     "team": "fabled",
-    "ability": "All players start dead (with no abilities). Each night, the Demon brings 1 player back to life instead of killing; each day, the town may vote to bring 1 player back. Once everyone is alive, play continues normally.",
+    "ability": "All players start dead. Each night*, the Demon resurrects a player. Each day, a vote may resurrect one player. When all are alive, all but 3 die.",
     "image": "https://chasedcampus.github.io/botc-scripts/i/house-of-eternal-silence/tombhouseofeternalsilence.png?v=1793464908",
     "flavor": "From stillness, it begins. In silence, the players are chosen — not by birth, but by return.",
-    "firstNight": 3,
-    "otherNight": 0,
-    "firstNightReminder": "If the Tomb is in play, the Demon chooses a dead player: they come back to life. Wake them to tell them.",
-    "otherNightReminder": "",
+    "firstNight": 0,
+    "otherNight": 1,
+    "firstNightReminder": "",
+    "otherNightReminder": "The Demon chooses a dead player: they come back to life. Wake them to tell them. If this was the last dead player, the Storyteller chooses which players die, leaving 3 alive.",
     "reminders": [
       "Risen",
       "Risen",
