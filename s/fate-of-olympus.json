@@ -422,7 +422,7 @@
     "id": "phobosfateofolympus",
     "name": "Phobos",
     "team": "minion",
-    "ability": "You start knowing Ares & Aphrodite, and they learn a Phobos is in play. If both are alive when just 4 players live, evil wins, even if you are dead. [+Ares & Aphrodite]",
+    "ability": "You start knowing Ares & Aphrodite. If both are alive when just 4 players live, evil wins, even if you are dead. [+Ares & Aphrodite]",
     "image": [
       "https://chasedcampus.github.io/botc-scripts/i/fate-of-olympus/phobosfateofolympus.png?v=1793464898",
       "https://chasedcampus.github.io/botc-scripts/i/fate-of-olympus/phobosfateofolympus_flip.png?v=1793464898"
