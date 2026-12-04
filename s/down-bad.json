@@ -553,7 +553,7 @@
     "id": "twink",
     "name": "Twink",
     "team": "demon",
-    "ability": "Each night*, choose a player: they die. If you die by execution, twink death: the player who nominated you becomes an evil Demon of a different type. [-1 Outsider]",
+    "ability": "Each night*, choose a player: they die. The 1st time you die by execution, the nominator becomes an evil Demon of a different type. [-1 Outsider]",
     "flavor": "I am NOT thirty. I am twenty-nine and three quarters. And if you people put me out to pasture, one of you is inheriting all of this.",
     "image": [
       "https://chasedcampus.github.io/botc-scripts/i/down-bad/twink.png?v=1793489115",
@@ -562,7 +562,7 @@
     "firstNight": 0,
     "firstNightReminder": "",
     "otherNight": 6,
-    "otherNightReminder": "The Twink chooses a player: they die :reminder: If the Twink was executed today (twink death): swap the *NOMINATOR*'s token for a different Demon (your choice), wake them, show *YOU ARE*, the new Demon token and a thumbs-down. They kill tonight. The game does not end.",
+    "otherNightReminder": "The Twink chooses a player: they die :reminder: If the Twink died by execution today, and this is the first twink death of the game: swap the *NOMINATOR*'s token for a different Demon (your choice), wake them, show *YOU ARE*, the new Demon token and a thumbs-down. They kill tonight. The game does not end.",
     "reminders": [
       "Dead",
       "Nominator"
