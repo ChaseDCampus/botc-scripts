@@ -30,18 +30,18 @@
   "imp",
   "vigormortis",
   {
-    "id": "unfinishedbusiness",
-    "name": "Unfinished Business",
-    "team": "fabled",
+    "id": "notary",
+    "name": "Notary",
+    "team": "loric",
     "ability": "Something bad might happen to whoever is most responsible for the death of the Wraith.",
     "flavor": "It isn't done with you. It was never done with you.",
     "firstNight": 0,
     "otherNight": 0,
     "setup": false,
     "reminders": [
-      "Haunted"
+      "Protected"
     ],
     "remindersGlobal": [],
-    "image": "https://chasedcampus.github.io/botc-scripts/i/whispers-rise/unfinishedbusiness.png?v=1794511539"
+    "image": "https://chasedcampus.github.io/botc-scripts/i/whispers-rise/notary.png?v=1796416385"
   }
 ]
