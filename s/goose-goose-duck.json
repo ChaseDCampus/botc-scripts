@@ -739,7 +739,7 @@
     "id": "locksmithgoosegooseduck",
     "name": "Locksmith",
     "team": "traveller",
-    "ability": "Each night, pick a player. If they are a Goose and you are good, they become the townsfolk they saw. If they are a townsfolk and you are evil, they become a Goose.",
+    "ability": "Each night, choose a player. If you are good & they are a Goose, they become the Townsfolk they saw. If you are evil & they are a Townsfolk, they become a Goose.",
     "image": [
       "https://chasedcampus.github.io/botc-scripts/i/goose-goose-duck/locksmithgoosegooseduck.png?v=1793588503",
       "https://chasedcampus.github.io/botc-scripts/i/goose-goose-duck/locksmithgoosegooseduck_good.png?v=1793588504",
