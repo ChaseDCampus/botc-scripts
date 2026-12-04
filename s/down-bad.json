@@ -401,7 +401,7 @@
     "id": "girlboss",
     "name": "Girlboss",
     "team": "minion",
-    "ability": "Each night, choose a player & 1 of these (not the same as last night), lasting until dusk: Gaslight: they are poisoned. Gatekeep: they register as good. Girlboss: if executed, they don't die.",
+    "ability": "Each night, choose a player to Gaslight (poisoned), Gatekeep (registers as good) or Girlboss (can't die by execution) until dusk. Not the same as last night.",
     "flavor": "That never happened. And if it did, she's lovely, actually. And if she isn't, I'm the CEO of it.",
     "image": [
       "https://chasedcampus.github.io/botc-scripts/i/down-bad/girlboss.png?v=1793489114",
