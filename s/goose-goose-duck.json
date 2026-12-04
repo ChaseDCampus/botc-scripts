@@ -513,7 +513,7 @@
     "id": "dodogoosegooseduck",
     "name": "Dodo",
     "team": "outsider",
-    "ability": "If you are executed, you win (alone). If there are 2 Dodos, you win only by getting the other executed. You might register as either alignment, even if dead. [+0 to +1 Dodo]",
+    "ability": "If you are executed while the only Dodo alive, you win. You might register as evil, even if dead. [+0 to +1 Dodo]",
     "image": [
       "https://chasedcampus.github.io/botc-scripts/i/goose-goose-duck/dodogoosegooseduck.png?v=1793588503",
       "https://chasedcampus.github.io/botc-scripts/i/goose-goose-duck/dodogoosegooseduck_flip.png?v=1793588503"
