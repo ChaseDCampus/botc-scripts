@@ -493,7 +493,7 @@
     "id": "firecrackernewyears",
     "name": "Firecracker",
     "team": "demon",
-    "ability": "Each night*, choose a player. Before midnight (night 3), they do not die yet. At midnight, every chosen player dies. After midnight, each player you choose dies. If 3 or more players die at midnight, evil wins.",
+    "ability": "Each night*, choose a player: they die at midnight, or at once after midnight. If 3 or more players die at midnight, evil wins.",
     "image": [
       "https://chasedcampus.github.io/botc-scripts/i/champagne-and-regrets/firecrackernewyears.png?v=1793584519",
       "https://chasedcampus.github.io/botc-scripts/i/champagne-and-regrets/firecrackernewyears_flip.png?v=1793584520"
@@ -502,7 +502,7 @@
     "firstNight": 0,
     "otherNight": 7,
     "firstNightReminder": "",
-    "otherNightReminder": "The Firecracker chooses a player: mark them COUNTED. At midnight every COUNTED player dies, and evil wins if 3 or more players died at midnight. After midnight, the chosen player dies.",
+    "otherNightReminder": "The Firecracker chooses a player: mark them COUNTED. At midnight, every COUNTED player dies, and evil wins if 3 or more players died that night. After midnight, the chosen player dies.",
     "reminders": [
       "Counted",
       "Counted",
