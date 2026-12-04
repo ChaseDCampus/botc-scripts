@@ -541,7 +541,7 @@
     "id": "doctordoomavengerslie",
     "name": "Doctor Doom",
     "team": "demon",
-    "ability": "Each night*, choose a player: they die. On your first night, choose a good player: for the rest of the game, they register as the Demon, and you register as good. [+1 Outsider]",
+    "ability": "Each night*, choose a player: they die. On your 1st night, choose a good player: while alive they register as the Demon & you register as good. [+1 Outsider]",
     "image": [
       "https://chasedcampus.github.io/botc-scripts/i/avengers-lie/doctordoomavengerslie.png?v=1793575450",
       "https://chasedcampus.github.io/botc-scripts/i/avengers-lie/doctordoomavengerslie_flip.png?v=1793575451"
@@ -549,7 +549,7 @@
     "flavor": "That was never Doom. It was a robot. The real one is standing right behind you.",
     "firstNight": 3,
     "otherNight": 11,
-    "firstNightReminder": "Doctor Doom chooses a good player: mark them DOOMBOT. They register as the Demon, and Doctor Doom registers as good, for the rest of the game.",
+    "firstNightReminder": "Doctor Doom chooses a good player: mark them DOOMBOT. While they live, they register as the Demon and Doctor Doom registers as good.",
     "otherNightReminder": "Doctor Doom chooses a player: they die.",
     "reminders": [
       "Doombot",
