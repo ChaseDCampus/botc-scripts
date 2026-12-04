@@ -230,7 +230,7 @@
     "id": "perzothatisarhap",
     "name": "Perzo",
     "team": "townsfolk",
-    "ability": "You have a secret connection (a player chosen by the Storyteller). Each night*, learn if they nominated today. Once per game, during the day, guess who they are: if correct, that night learn the evil characters in play.",
+    "ability": "Each night*, learn if a specific player nominated today. If you guess (once) who it is, learn the evil characters in play.",
     "image": [
       "https://chasedcampus.github.io/botc-scripts/i/thats-another-rhap/perzothatisarhap.png?v=1793855856",
       "https://chasedcampus.github.io/botc-scripts/i/thats-another-rhap/perzothatisarhap_flip.png?v=1793855858"
@@ -325,7 +325,7 @@
     "id": "lewlewthatisarhap",
     "name": "LewLew",
     "team": "outsider",
-    "ability": "You think you are a Townsfolk, but you are not. Each day, the first nomination is random: the Storyteller picks the nominee. When just 3 players live, you lose this ability.",
+    "ability": "You think you are a Townsfolk, but you are not. Each day, the 1st nomination is random. If just 3 players live, you lose this ability.",
     "image": [
       "https://chasedcampus.github.io/botc-scripts/i/thats-another-rhap/lewlewthatisarhap.png?v=1793855857",
       "https://chasedcampus.github.io/botc-scripts/i/thats-another-rhap/lewlewthatisarhap_flip.png?v=1793855856"
