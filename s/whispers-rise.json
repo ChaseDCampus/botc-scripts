@@ -2,7 +2,18 @@
   {
     "id": "_meta",
     "name": "Whispers Rise After Innocents Turn Haunted",
-    "author": "chäse"
+    "author": "chäse",
+    "logo": "https://chasedcampus.github.io/botc-scripts/i/whispers-rise/_logo.png?v=1796489589",
+    "firstNight": [
+      "dusk",
+      "minioninfo",
+      "demoninfo",
+      "dawn"
+    ],
+    "otherNight": [
+      "dusk",
+      "dawn"
+    ]
   },
   "empath",
   "chambermaid",
