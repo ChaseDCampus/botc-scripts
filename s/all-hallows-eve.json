@@ -3,12 +3,13 @@
     "id": "_meta",
     "name": "All Hallows' Eve",
     "author": "chäse",
-    "logo": "https://chasedcampus.github.io/botc-scripts/i/all-hallows-eve/_logo.png?v=1793466660",
+    "logo": "https://chasedcampus.github.io/botc-scripts/i/all-hallows-eve/_logo.png?v=1796484435",
     "firstNight": [
       "dusk",
       "candybowlallhallowseve",
       "minioninfo",
       "demoninfo",
+      "guiseroneoffcharacters",
       "badappleallhallowseve",
       "costumemakerallhallowseve",
       "torchbearerallhallowseve",
@@ -16,11 +17,11 @@
       "trickortreaterallhallowseve",
       "partyhostallhallowseve",
       "cornmazeallhallowseve",
-      "guiseroneoffcharacters",
       "dawn"
     ],
     "otherNight": [
       "dusk",
+      "guiseroneoffcharacters",
       "candybowlallhallowseve",
       "badappleallhallowseve",
       "costumemakerallhallowseve",
@@ -38,7 +39,6 @@
       "cornmazeallhallowseve",
       "batallhallowseve",
       "doorbellallhallowseve",
-      "guiseroneoffcharacters",
       "dawn"
     ]
   },
@@ -52,7 +52,7 @@
       "https://chasedcampus.github.io/botc-scripts/i/all-hallows-eve/partyhostallhallowseve_flip.png?v=1793501022"
     ],
     "flavor": "Three guests arrived together. One of them didn't bring anything.",
-    "firstNight": 9,
+    "firstNight": 10,
     "otherNight": 0,
     "firstNightReminder": "Point to 3 players, exactly 1 of whom is evil. Mark them GUEST.",
     "otherNightReminder": "",
@@ -75,7 +75,7 @@
     ],
     "flavor": "Take one. Okay, take two. Nobody is checking.",
     "firstNight": 1,
-    "otherNight": 1,
+    "otherNight": 2,
     "firstNightReminder": "The Candy Bowl chooses a player: mark them TREAT.",
     "otherNightReminder": "The Candy Bowl chooses a player: mark them TREAT.",
     "reminders": [
@@ -94,8 +94,8 @@
       "https://chasedcampus.github.io/botc-scripts/i/all-hallows-eve/ouijaboardallhallowseve_flip.png?v=1793501022"
     ],
     "flavor": "Nobody is moving it. Everybody is moving it.",
-    "firstNight": 7,
-    "otherNight": 13,
+    "firstNight": 8,
+    "otherNight": 14,
     "firstNightReminder": "The Ouija Board points at a dead player. Wake that dead player: they point at a living player. Put them to sleep. Tell the Ouija Board if that player is evil (thumbs down) or not (thumbs up).",
     "otherNightReminder": "The Ouija Board points at a dead player. Wake that dead player: they point at a living player. Put them to sleep. Tell the Ouija Board if that player is evil (thumbs down) or not (thumbs up).",
     "reminders": [
@@ -114,8 +114,8 @@
       "https://chasedcampus.github.io/botc-scripts/i/all-hallows-eve/cornmazeallhallowseve_flip.png?v=1793501022"
     ],
     "flavor": "Keep your left hand on the wall. Or was it the right?",
-    "firstNight": 10,
-    "otherNight": 15,
+    "firstNight": 11,
+    "otherNight": 16,
     "firstNightReminder": "Point clockwise or anticlockwise toward the nearer Demon, or point straight up if they are equally close.",
     "otherNightReminder": "Point clockwise or anticlockwise toward the nearer Demon, or point straight up if they are equally close.",
     "reminders": [],
@@ -132,8 +132,8 @@
       "https://chasedcampus.github.io/botc-scripts/i/all-hallows-eve/trickortreaterallhallowseve_flip.png?v=1793501022"
     ],
     "flavor": "Third house on the left gives out full-size bars. Fourth house gives out pennies. Never go to the fourth house.",
-    "firstNight": 8,
-    "otherNight": 14,
+    "firstNight": 9,
+    "otherNight": 15,
     "firstNightReminder": "The Trick-or-Treater chooses a player not yet marked CHOSEN: mark them CHOSEN. Nod for treat (a Townsfolk), shake your head for trick (anything else).",
     "otherNightReminder": "The Trick-or-Treater chooses a player not yet marked CHOSEN: mark them CHOSEN. Nod for treat (a Townsfolk), shake your head for trick (anything else).",
     "reminders": [
@@ -159,7 +159,7 @@
     ],
     "flavor": "Ding dong. Ding dong. Ding dong. Nobody there.",
     "firstNight": 0,
-    "otherNight": 17,
+    "otherNight": 18,
     "firstNightReminder": "",
     "otherNightReminder": "Show the Doorbell how many players chose them tonight.",
     "reminders": [],
@@ -177,7 +177,7 @@
     ],
     "flavor": "It can't see a thing. It heard you, though.",
     "firstNight": 0,
-    "otherNight": 16,
+    "otherNight": 17,
     "firstNightReminder": "",
     "otherNightReminder": "Show the Bat how many of their living neighbours woke tonight (0, 1 or 2).",
     "reminders": [],
@@ -195,7 +195,7 @@
     ],
     "flavor": "Silver, garlic, holy water, a wooden stake and a strong opinion about which neighbour it is.",
     "firstNight": 0,
-    "otherNight": 7,
+    "otherNight": 8,
     "firstNightReminder": "",
     "otherNightReminder": "The Monster Hunter may choose a player. If evil, they die; if good, the Monster Hunter dies. Mark NO ABILITY.",
     "reminders": [
@@ -215,7 +215,7 @@
     ],
     "flavor": "Stitched together from whatever the village threw away. Today, that was a Doorbell.",
     "firstNight": 0,
-    "otherNight": 11,
+    "otherNight": 12,
     "firstNightReminder": "",
     "otherNightReminder": "If a good player was executed today, wake the Monster: they may become that character. If they nod, swap the Monster token for that character and show it to them.",
     "reminders": [],
@@ -295,7 +295,7 @@
     ],
     "flavor": "Dying was the easy part. Climbing back out took all night.",
     "firstNight": 0,
-    "otherNight": 12,
+    "otherNight": 13,
     "firstNightReminder": "",
     "otherNightReminder": "If the Skeleton died since last night, wake them: they choose 3 players. Nod if one of them is the Demon. Mark RISEN.",
     "reminders": [
@@ -315,7 +315,7 @@
     ],
     "flavor": "Perfectly lovely for two nights a month. Please plan accordingly.",
     "firstNight": 0,
-    "otherNight": 6,
+    "otherNight": 7,
     "firstNightReminder": "",
     "otherNightReminder": "If it is night 3, wake the Werewolf: show the YOU ARE token and thumbs down, then point to the Demon. Wake the Demon and point to the Werewolf. Mark EVIL.",
     "reminders": [
@@ -394,8 +394,8 @@
       "https://chasedcampus.github.io/botc-scripts/i/all-hallows-eve/torchbearerallhallowseve_flip.png?v=1793501022"
     ],
     "flavor": "Every mob needs someone to light the first torch.",
-    "firstNight": 6,
-    "otherNight": 4,
+    "firstNight": 7,
+    "otherNight": 5,
     "firstNightReminder": "The Torchbearer chooses a player: mark them TORCH.",
     "otherNightReminder": "The Torchbearer chooses a player: mark them TORCH.",
     "reminders": [
@@ -414,8 +414,8 @@
       "https://chasedcampus.github.io/botc-scripts/i/all-hallows-eve/costumemakerallhallowseve_flip.png?v=1793501022"
     ],
     "flavor": "One mask for the party. One mask for the morning after.",
-    "firstNight": 5,
-    "otherNight": 3,
+    "firstNight": 6,
+    "otherNight": 4,
     "firstNightReminder": "The Costume Maker chooses a player and a character and alignment: mark them COSTUME.",
     "otherNightReminder": "The Costume Maker chooses a player and a character and alignment: mark them COSTUME.",
     "reminders": [
@@ -434,8 +434,8 @@
       "https://chasedcampus.github.io/botc-scripts/i/all-hallows-eve/badappleallhallowseve_flip.png?v=1793501022"
     ],
     "flavor": "Looks like a treat. Always check your candy.",
-    "firstNight": 4,
-    "otherNight": 2,
+    "firstNight": 5,
+    "otherNight": 3,
     "firstNightReminder": "The Bad Apple chooses a player: mark them POISONED. If they are a Townsfolk, show the Bad Apple their character token.",
     "otherNightReminder": "The Bad Apple chooses a player: mark them POISONED. If they are a Townsfolk, show the Bad Apple their character token.",
     "reminders": [
@@ -455,7 +455,7 @@
     ],
     "flavor": "The dead don't need it. That's the whole argument.",
     "firstNight": 0,
-    "otherNight": 5,
+    "otherNight": 6,
     "firstNightReminder": "",
     "otherNightReminder": "The Grave Robber chooses a dead player: mark them STOLEN. The Grave Robber has that player's ability tonight.",
     "reminders": [
@@ -475,7 +475,7 @@
     ],
     "flavor": "Invite him in once. That's all it takes.",
     "firstNight": 0,
-    "otherNight": 10,
+    "otherNight": 11,
     "firstNightReminder": "",
     "otherNightReminder": "The Vampire chooses a player and may choose to bite. Bite: they turn evil instead; wake them, show thumbs down and point to the Vampire; mark NO BITE. Otherwise they die.",
     "reminders": [
@@ -496,7 +496,7 @@
     ],
     "flavor": "He's been looking for a head that fits for two hundred years.",
     "firstNight": 0,
-    "otherNight": 9,
+    "otherNight": 10,
     "firstNightReminder": "",
     "otherNightReminder": "The Headless Horseman chooses a player: they die. If they were a Townsfolk, mark them HEAD: the Headless Horseman now registers as that character.",
     "reminders": [
@@ -518,7 +518,7 @@
     ],
     "flavor": "The phone has been ringing for an hour. It's coming from inside the house.",
     "firstNight": 0,
-    "otherNight": 8,
+    "otherNight": 9,
     "firstNightReminder": "",
     "otherNightReminder": "The Babysitter chooses a player: mark them WATCHED. If they would die tonight, the Babysitter dies instead.",
     "reminders": [
@@ -534,8 +534,8 @@
     "ability": "Each night, the Demon chooses a player: they choose trick or treat. If trick, something bad happens to another player. If treat, something good happens to them.",
     "image": "https://chasedcampus.github.io/botc-scripts/i/all-hallows-eve/guiser.png?v=1796423748",
     "flavor": "Give us a treat, or we will play a trick.",
-    "firstNight": 11,
-    "otherNight": 18,
+    "firstNight": 4,
+    "otherNight": 1,
     "firstNightReminder": "The Demon points at a player. Wake that player: they choose trick (thumbs down) or treat (thumbs up). If trick, choose another player: something bad happens to them. If treat, something good happens to the chosen player.",
     "otherNightReminder": "The Demon points at a player. Wake that player: they choose trick (thumbs down) or treat (thumbs up). If trick, choose another player: something bad happens to them. If treat, something good happens to the chosen player.",
     "reminders": [],
