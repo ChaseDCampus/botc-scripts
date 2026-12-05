@@ -1,8 +1,9 @@
 [
   {
     "id": "_meta",
-    "name": "That's a RHAP",
+    "name": "Character Study",
     "author": "chäse",
+    "logo": "https://chasedcampus.github.io/botc-scripts/i/thats-a-rhap/_logo.png?v=1796488353",
     "almanac": "https://www.bloodstar.xyz/p/chase2013/ThatIsARHAP/almanac.html",
     "firstNight": [
       "dusk",
