@@ -8,45 +8,45 @@
       "dusk",
       "minioninfo",
       "demoninfo",
-      "risingseaatlantis",
-      "sirenatlantis",
+      "delugeatlantis",
+      "loreleiatlantis",
       "whirlpoolatlantis",
-      "blackpearlatlantis",
-      "tidechartatlantis",
-      "astrolabeatlantis",
-      "bronzepillaratlantis",
-      "kingsringatlantis",
-      "orichalcumatlantis",
+      "pearleratlantis",
+      "pilotatlantis",
+      "helmsmanatlantis",
+      "lawgiveratlantis",
+      "archonatlantis",
+      "assayeratlantis",
       "dawn"
     ],
     "otherNight": [
       "dusk",
-      "sirenatlantis",
-      "seawallatlantis",
-      "undertowatlantis",
-      "risingseaatlantis",
+      "loreleiatlantis",
+      "sentryatlantis",
+      "riptideatlantis",
+      "delugeatlantis",
       "whirlpoolatlantis",
       "krakenatlantis",
-      "greatwaveatlantis",
+      "tsunamiatlantis",
       "lifeboatatlantis",
-      "kingsringatlantis",
-      "blackpearlatlantis",
-      "astrolabeatlantis",
-      "conchshellatlantis",
-      "sunkenbellatlantis",
-      "divingbellatlantis",
-      "orichalcumatlantis",
+      "archonatlantis",
+      "pearleratlantis",
+      "helmsmanatlantis",
+      "watchmanatlantis",
+      "leadsmanatlantis",
+      "salvageratlantis",
+      "assayeratlantis",
       "dawn"
     ]
   },
   {
-    "id": "tidechartatlantis",
-    "name": "Tide Chart",
+    "id": "pilotatlantis",
+    "name": "Pilot",
     "team": "townsfolk",
     "ability": "You start knowing who the Harbour is.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/tidechartatlantis.png?v=1796829487",
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/tidechartatlantis_flip.png?v=1796829487"
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/pilotatlantis.png?v=1796842567",
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/pilotatlantis_flip.png?v=1796842567"
     ],
     "flavor": "Every high water mark, written down. Nobody read the last line.",
     "firstNight": 7,
@@ -58,13 +58,13 @@
     "setup": false
   },
   {
-    "id": "bronzepillaratlantis",
-    "name": "Bronze Pillar",
+    "id": "lawgiveratlantis",
+    "name": "Lawgiver",
     "team": "townsfolk",
     "ability": "You start knowing a Minion character that is in play.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/bronzepillaratlantis.png?v=1796829487",
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/bronzepillaratlantis_flip.png?v=1796829486"
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/lawgiveratlantis.png?v=1796842567",
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/lawgiveratlantis_flip.png?v=1796842566"
     ],
     "flavor": "The laws of the ten kings, carved where nobody could lose them.",
     "firstNight": 9,
@@ -76,19 +76,19 @@
     "setup": false
   },
   {
-    "id": "kingsringatlantis",
-    "name": "King's Ring",
+    "id": "archonatlantis",
+    "name": "Archon",
     "team": "townsfolk",
-    "ability": "You start knowing the other King's Rings. If one of you is flooded, the others learn this. [+0 to +2 King's Rings]",
+    "ability": "You start knowing the other Archons. If one of you is flooded, the others learn this. [+0 to +2 Archons]",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/kingsringatlantis.png?v=1796829487",
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/kingsringatlantis_flip.png?v=1796829487"
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/archonatlantis.png?v=1796842567",
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/archonatlantis_flip.png?v=1796842567"
     ],
     "flavor": "Ten kings, ten rings, one oath sworn over the blood of a bull.",
     "firstNight": 10,
     "otherNight": 9,
-    "firstNightReminder": "Wake the King's Rings together: they see each other.",
-    "otherNightReminder": "If a King's Ring was flooded tonight, wake the other King's Rings and point to them.",
+    "firstNightReminder": "Wake the Archons together: they see each other.",
+    "otherNightReminder": "If an Archon was flooded tonight, wake the other Archons and point to them.",
     "reminders": [
       "Flooded"
     ],
@@ -102,33 +102,33 @@
     ]
   },
   {
-    "id": "astrolabeatlantis",
-    "name": "Astrolabe",
+    "id": "helmsmanatlantis",
+    "name": "Helmsman",
     "team": "townsfolk",
     "ability": "Each night, you learn how many evil players sit between the Harbour and you, clockwise.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/astrolabeatlantis.png?v=1796829486",
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/astrolabeatlantis_flip.png?v=1796829486"
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/helmsmanatlantis.png?v=1796842566",
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/helmsmanatlantis_flip.png?v=1796842567"
     ],
     "flavor": "Measure the stars, measure the shore, measure the distance to the liar.",
     "firstNight": 8,
     "otherNight": 11,
-    "firstNightReminder": "Show how many evil players sit clockwise from the HARBOUR to the Astrolabe.",
-    "otherNightReminder": "Show how many evil players sit clockwise from the HARBOUR to the Astrolabe.",
+    "firstNightReminder": "Show how many evil players sit clockwise from the HARBOUR to the Helmsman.",
+    "otherNightReminder": "Show how many evil players sit clockwise from the HARBOUR to the Helmsman.",
     "reminders": [],
     "remindersGlobal": [],
     "setup": false
   },
   {
-    "id": "sunkenbellatlantis",
-    "name": "Sunken Bell",
+    "id": "leadsmanatlantis",
+    "name": "Leadsman",
     "team": "townsfolk",
     "ability": "Each night*, you learn how many living players are flooded.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/sunkenbellatlantis.png?v=1796829487",
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/sunkenbellatlantis_flip.png?v=1796829487"
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/leadsmanatlantis.png?v=1796842567",
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/leadsmanatlantis_flip.png?v=1796842567"
     ],
-    "flavor": "It still rings at high tide, from somewhere under the square.",
+    "flavor": "Drop the line, count the marks, and tell the captain how deep it's got.",
     "firstNight": 0,
     "otherNight": 13,
     "firstNightReminder": "",
@@ -138,37 +138,37 @@
     "setup": false
   },
   {
-    "id": "conchshellatlantis",
-    "name": "Conch Shell",
+    "id": "watchmanatlantis",
+    "name": "Watchman",
     "team": "townsfolk",
     "ability": "Each night*, choose a player: you learn if they are flooded.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/conchshellatlantis.png?v=1796829487",
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/conchshellatlantis_flip.png?v=1796829487"
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/watchmanatlantis.png?v=1796842566",
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/watchmanatlantis_flip.png?v=1796842567"
     ],
     "flavor": "Hold it to your ear. The sea is closer than it sounds.",
     "firstNight": 0,
     "otherNight": 12,
     "firstNightReminder": "",
-    "otherNightReminder": "The Conch Shell chooses a player: nod if they are FLOODED.",
+    "otherNightReminder": "The Watchman chooses a player: nod if they are FLOODED.",
     "reminders": [],
     "remindersGlobal": [],
     "setup": false
   },
   {
-    "id": "seawallatlantis",
-    "name": "Seawall",
+    "id": "sentryatlantis",
+    "name": "Sentry",
     "team": "townsfolk",
     "ability": "Each night*, choose a player (not yourself): tonight, the Demon can't kill them, and the sea skips them.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/seawallatlantis.png?v=1796829487",
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/seawallatlantis_flip.png?v=1796829487"
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/sentryatlantis.png?v=1796842567",
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/sentryatlantis_flip.png?v=1796842567"
     ],
     "flavor": "Built higher every year. Never quite high enough.",
     "firstNight": 0,
     "otherNight": 2,
     "firstNightReminder": "",
-    "otherNightReminder": "The Seawall chooses a player: mark them SAFE and SKIPPED.",
+    "otherNightReminder": "The Sentry chooses a player: mark them SAFE and SKIPPED.",
     "reminders": [
       "Safe",
       "Skipped"
@@ -177,37 +177,37 @@
     "setup": false
   },
   {
-    "id": "divingbellatlantis",
-    "name": "Diving Bell",
+    "id": "salvageratlantis",
+    "name": "Salvager",
     "team": "townsfolk",
     "ability": "Each night*, choose a dead player: you learn their character. You get true information even while flooded.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/divingbellatlantis.png?v=1796829486",
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/divingbellatlantis_flip.png?v=1796829487"
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/salvageratlantis.png?v=1796842567",
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/salvageratlantis_flip.png?v=1796842567"
     ],
     "flavor": "A bubble of air, a lantern, and a long way down.",
     "firstNight": 0,
     "otherNight": 14,
     "firstNightReminder": "",
-    "otherNightReminder": "The Diving Bell chooses a dead player: show their character token.",
+    "otherNightReminder": "The Salvager chooses a dead player: show their character token.",
     "reminders": [],
     "remindersGlobal": [],
     "setup": false
   },
   {
-    "id": "orichalcumatlantis",
-    "name": "Orichalcum",
+    "id": "assayeratlantis",
+    "name": "Assayer",
     "team": "townsfolk",
     "ability": "Once per game, at night, choose 3 players: you learn if the Demon is one of them.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/orichalcumatlantis.png?v=1796829487",
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/orichalcumatlantis_flip.png?v=1796829487"
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/assayeratlantis.png?v=1796842568",
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/assayeratlantis_flip.png?v=1796842567"
     ],
     "flavor": "The metal that glowed like fire. It still glows near the guilty.",
     "firstNight": 11,
     "otherNight": 15,
-    "firstNightReminder": "The Orichalcum may choose 3 players: nod if the Demon is one of them.",
-    "otherNightReminder": "The Orichalcum may choose 3 players: nod if the Demon is one of them.",
+    "firstNightReminder": "The Assayer may choose 3 players: nod if the Demon is one of them.",
+    "otherNightReminder": "The Assayer may choose 3 players: nod if the Demon is one of them.",
     "reminders": [
       "No ability"
     ],
@@ -220,8 +220,8 @@
     "team": "townsfolk",
     "ability": "Once per game, during the day, publicly choose a player: if they are evil, they are flooded.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/harpoonatlantis.png?v=1796829487",
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/harpoonatlantis_flip.png?v=1796829487"
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/harpoonatlantis.png?v=1796842567",
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/harpoonatlantis_flip.png?v=1796842566"
     ],
     "flavor": "One throw. If it bites, the rope does the rest.",
     "firstNight": 0,
@@ -241,8 +241,8 @@
     "team": "townsfolk",
     "ability": "Once per game, during the day, publicly choose a player: if they are flooded, they no longer are.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/hippocampusatlantis.png?v=1796829487",
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/hippocampusatlantis_flip.png?v=1796829487"
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/hippocampusatlantis.png?v=1796842567",
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/hippocampusatlantis_flip.png?v=1796842568"
     ],
     "flavor": "Half horse, half fish, and the only thing in the city still in a hurry.",
     "firstNight": 0,
@@ -261,8 +261,8 @@
     "team": "townsfolk",
     "ability": "If you die at night, choose a living player: you learn their character.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/lifeboatatlantis.png?v=1796829487",
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/lifeboatatlantis_flip.png?v=1796829486"
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/lifeboatatlantis.png?v=1796842567",
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/lifeboatatlantis_flip.png?v=1796842566"
     ],
     "flavor": "Room for one more. There is always room for one more.",
     "firstNight": 0,
@@ -274,13 +274,13 @@
     "setup": false
   },
   {
-    "id": "bullatlantis",
-    "name": "Sacrificial Bull",
+    "id": "votaryatlantis",
+    "name": "Votary",
     "team": "townsfolk",
     "ability": "If you are executed, the sea stops rising for the rest of the game.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/bullatlantis.png?v=1796829487",
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/bullatlantis_flip.png?v=1796829487"
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/votaryatlantis.png?v=1796842568",
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/votaryatlantis_flip.png?v=1796842568"
     ],
     "flavor": "Garlanded, honoured, and walked very carefully up the temple steps.",
     "firstNight": 0,
@@ -299,8 +299,8 @@
     "team": "outsider",
     "ability": "You do not know you are the Sandcastle. You think you are a Townsfolk, but you are flooded from the start.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/sandcastleatlantis.png?v=1796829487",
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/sandcastleatlantis_flip.png?v=1796829487"
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/sandcastleatlantis.png?v=1796842567",
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/sandcastleatlantis_flip.png?v=1796842567"
     ],
     "flavor": "Magnificent until the first wave.",
     "firstNight": 0,
@@ -331,8 +331,8 @@
     "team": "outsider",
     "ability": "If you are flooded, you die.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/castawayatlantis.png?v=1796829486",
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/castawayatlantis_flip.png?v=1796829487"
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/castawayatlantis.png?v=1796842566",
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/castawayatlantis_flip.png?v=1796842567"
     ],
     "flavor": "Never learned to swim. Always meant to.",
     "firstNight": 0,
@@ -347,12 +347,12 @@
   },
   {
     "id": "amphoraatlantis",
-    "name": "Leaky Amphora",
+    "name": "Amphora",
     "team": "outsider",
     "ability": "If you are flooded, a living neighbour is flooded too.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/amphoraatlantis.png?v=1796829487",
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/amphoraatlantis_flip.png?v=1796829487"
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/amphoraatlantis.png?v=1796842567",
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/amphoraatlantis_flip.png?v=1796842568"
     ],
     "flavor": "It held wine for a hundred years. Now it holds the sea.",
     "firstNight": 0,
@@ -371,8 +371,8 @@
     "team": "outsider",
     "ability": "If you die, the sea floods 2 players the next night.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/shipwreckatlantis.png?v=1796829487",
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/shipwreckatlantis_flip.png?v=1796829487"
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/shipwreckatlantis.png?v=1796842567",
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/shipwreckatlantis_flip.png?v=1796842567"
     ],
     "flavor": "Somebody always says the reef is further out.",
     "firstNight": 0,
@@ -386,19 +386,19 @@
     "setup": false
   },
   {
-    "id": "sirenatlantis",
-    "name": "Siren",
+    "id": "loreleiatlantis",
+    "name": "Lorelei",
     "team": "minion",
     "ability": "Each night, choose a player: they are poisoned until dusk tomorrow.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/sirenatlantis.png?v=1796829487",
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/sirenatlantis_flip.png?v=1796829486"
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/loreleiatlantis.png?v=1796842567",
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/loreleiatlantis_flip.png?v=1796842566"
     ],
     "flavor": "Every sailor heard the song. None of them remember the words.",
     "firstNight": 4,
     "otherNight": 1,
-    "firstNightReminder": "The Siren chooses a player: mark them POISONED.",
-    "otherNightReminder": "The Siren chooses a player: mark them POISONED.",
+    "firstNightReminder": "The Lorelei chooses a player: mark them POISONED.",
+    "otherNightReminder": "The Lorelei chooses a player: mark them POISONED.",
     "reminders": [
       "Poisoned"
     ],
@@ -406,13 +406,13 @@
     "setup": false
   },
   {
-    "id": "blackpearlatlantis",
-    "name": "Black Pearl",
+    "id": "pearleratlantis",
+    "name": "Pearler",
     "team": "minion",
     "ability": "Each night, you learn who is flooded, and a good player's character.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/blackpearlatlantis.png?v=1796829487",
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/blackpearlatlantis_flip.png?v=1796829487"
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/pearleratlantis.png?v=1796842566",
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/pearleratlantis_flip.png?v=1796842567"
     ],
     "flavor": "Grown in the dark, around something that didn't belong.",
     "firstNight": 6,
@@ -424,19 +424,19 @@
     "setup": false
   },
   {
-    "id": "undertowatlantis",
-    "name": "Undertow",
+    "id": "riptideatlantis",
+    "name": "Riptide",
     "team": "minion",
     "ability": "Each night*, you choose who the sea floods. If every living good player is flooded, evil wins.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/undertowatlantis.png?v=1796829487",
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/undertowatlantis_flip.png?v=1796829487"
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/riptideatlantis.png?v=1796842567",
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/riptideatlantis_flip.png?v=1796842568"
     ],
     "flavor": "The water looks calm on top. That's how it gets you.",
     "firstNight": 0,
     "otherNight": 3,
     "firstNightReminder": "",
-    "otherNightReminder": "The Undertow chooses who the sea floods: mark them FLOODED instead of the next player clockwise.",
+    "otherNightReminder": "The Riptide chooses who the sea floods: mark them FLOODED instead of the next player clockwise.",
     "reminders": [
       "Flooded"
     ],
@@ -449,8 +449,8 @@
     "team": "minion",
     "ability": "Once per game, at night, choose a player: they and their living neighbours are flooded.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/whirlpoolatlantis.png?v=1796829487",
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/whirlpoolatlantis_flip.png?v=1796829487"
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/whirlpoolatlantis.png?v=1796842568",
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/whirlpoolatlantis_flip.png?v=1796842566"
     ],
     "flavor": "Round and round, and down.",
     "firstNight": 5,
@@ -467,19 +467,19 @@
     "setup": false
   },
   {
-    "id": "greatwaveatlantis",
-    "name": "Great Wave",
+    "id": "tsunamiatlantis",
+    "name": "Tsunami",
     "team": "demon",
     "ability": "Each night*, choose a player: they die. The sea floods 2 players each night. [+1 Outsider]",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/greatwaveatlantis.png?v=1796829487",
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/greatwaveatlantis_flip.png?v=1796829487"
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/tsunamiatlantis.png?v=1796842567",
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/tsunamiatlantis_flip.png?v=1796842566"
     ],
     "flavor": "First the sea went out. Then everyone went to look.",
     "firstNight": 0,
     "otherNight": 7,
     "firstNightReminder": "",
-    "otherNightReminder": "The Great Wave chooses a player: they die.",
+    "otherNightReminder": "The Tsunami chooses a player: they die.",
     "reminders": [
       "Dead"
     ],
@@ -492,8 +492,8 @@
     "team": "demon",
     "ability": "Each night*, choose a player: they die. If they were flooded, you may choose another player: they die too. [-1 Outsider]",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/krakenatlantis.png?v=1796829487",
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/krakenatlantis_flip.png?v=1796829487"
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/krakenatlantis.png?v=1796842567",
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/krakenatlantis_flip.png?v=1796842568"
     ],
     "flavor": "It waited a long time for the city to come down to it.",
     "firstNight": 0,
@@ -513,9 +513,9 @@
     "team": "traveller",
     "ability": "Each day, you may publicly choose a player: tonight, the sea skips them.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/triremeatlantis.png?v=1796829487",
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/triremeatlantis_good.png?v=1796829487",
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/triremeatlantis_evil.png?v=1796829487"
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/triremeatlantis.png?v=1796842567",
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/triremeatlantis_good.png?v=1796842567",
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/triremeatlantis_evil.png?v=1796842566"
     ],
     "flavor": "Three banks of oars and a captain who has seen this before.",
     "firstNight": 0,
@@ -534,9 +534,9 @@
     "team": "traveller",
     "ability": "Once per game, during the day, publicly choose a player: if they are flooded, they are executed. If not, you are executed.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/hopliteatlantis.png?v=1796829487",
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/hopliteatlantis_good.png?v=1796829487",
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/hopliteatlantis_evil.png?v=1796829487"
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/hopliteatlantis.png?v=1796842568",
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/hopliteatlantis_good.png?v=1796842567",
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/hopliteatlantis_evil.png?v=1796842568"
     ],
     "flavor": "Athens sent its sons across the sea to settle the matter.",
     "firstNight": 0,
@@ -550,11 +550,11 @@
     "setup": false
   },
   {
-    "id": "risingseaatlantis",
-    "name": "Rising Sea",
+    "id": "delugeatlantis",
+    "name": "Deluge",
     "team": "loric",
     "ability": "The Storyteller secretly picks a Harbour player. Each night*, the sea floods the next unflooded living player clockwise from them: they are drunk.",
-    "image": "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/risingseaatlantis.png?v=1796829487",
+    "image": "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/risingseaatlantis.png?v=1796842568",
     "flavor": "It did not happen in a single day and night. It only felt that way.",
     "firstNight": 3,
     "otherNight": 4,
