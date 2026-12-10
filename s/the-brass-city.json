@@ -1,0 +1,576 @@
+[
+  {
+    "id": "_meta",
+    "name": "The Brass City",
+    "author": "chäse",
+    "logo": "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/_logo.png?v=1796872197",
+    "firstNight": [
+      "dusk",
+      "minioninfo",
+      "demoninfo",
+      "enchanterbrass",
+      "brigandbrass",
+      "sirajbrass",
+      "sisterbrass",
+      "caliphbrass",
+      "cameleerbrass",
+      "peddlerbrass",
+      "dawn"
+    ],
+    "otherNight": [
+      "dusk",
+      "enchanterbrass",
+      "brigandbrass",
+      "tempterbrass",
+      "janissarybrass",
+      "sultanbrass",
+      "maridbrass",
+      "simoombrass",
+      "sirajbrass",
+      "sisterbrass",
+      "jewellerbrass",
+      "qadibrass",
+      "caliphbrass",
+      "cameleerbrass",
+      "peddlerbrass",
+      "calligrapherbrass",
+      "crierbrass",
+      "dawn"
+    ]
+  },
+  {
+    "id": "sisterbrass",
+    "name": "Sister",
+    "team": "townsfolk",
+    "ability": "You start knowing the Narrator. If they die, you become the Narrator. [+the Narrator]",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/sisterbrass.png?v=1796872215",
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/sisterbrass_flip.png?v=1796872214"
+    ],
+    "flavor": "Sits at the foot of the bed every night and asks for one more story. On purpose.",
+    "firstNight": 6,
+    "otherNight": 9,
+    "firstNightReminder": "Point to the NARRATOR.",
+    "otherNightReminder": "If the Narrator died today or tonight, wake the Sister: show them the Narrator token. They are now the Narrator.",
+    "reminders": [],
+    "remindersGlobal": [],
+    "setup": true
+  },
+  {
+    "id": "peddlerbrass",
+    "name": "Peddler",
+    "team": "townsfolk",
+    "ability": "Each night, choose a character: you learn if it is in play.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/peddlerbrass.png?v=1796872214",
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/peddlerbrass_flip.png?v=1796872215"
+    ],
+    "flavor": "Has one of everything. Somewhere. Possibly.",
+    "firstNight": 9,
+    "otherNight": 14,
+    "firstNightReminder": "The Peddler chooses a character: nod if it is in play.",
+    "otherNightReminder": "The Peddler chooses a character: nod if it is in play.",
+    "reminders": [],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
+    "id": "caliphbrass",
+    "name": "Caliph",
+    "team": "townsfolk",
+    "ability": "Each night, you learn if your living neighbours have the same alignment.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/caliphbrass.png?v=1796872215",
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/caliphbrass_flip.png?v=1796872214"
+    ],
+    "flavor": "Walks the streets at night in a borrowed cloak, listening at doors.",
+    "firstNight": 7,
+    "otherNight": 12,
+    "firstNightReminder": "Nod if the Caliph's living neighbours share an alignment.",
+    "otherNightReminder": "Nod if the Caliph's living neighbours share an alignment.",
+    "reminders": [],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
+    "id": "cameleerbrass",
+    "name": "Cameleer",
+    "team": "townsfolk",
+    "ability": "Each night, you learn if the nearest evil player sits clockwise or anticlockwise from you.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/cameleerbrass.png?v=1796872214",
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/cameleerbrass_flip.png?v=1796872215"
+    ],
+    "flavor": "Camels can smell water three days off. Trouble, about the same.",
+    "firstNight": 8,
+    "otherNight": 13,
+    "firstNightReminder": "Point clockwise or anticlockwise toward the nearest evil player.",
+    "otherNightReminder": "Point clockwise or anticlockwise toward the nearest evil player.",
+    "reminders": [],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
+    "id": "jewellerbrass",
+    "name": "Jeweller",
+    "team": "townsfolk",
+    "ability": "Each night*, you learn if the Siraj's holder is good.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/jewellerbrass.png?v=1796872214",
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/jewellerbrass_flip.png?v=1796872214"
+    ],
+    "flavor": "Brass, gold, or a liar. One tap with the little hammer and you know.",
+    "firstNight": 0,
+    "otherNight": 10,
+    "firstNightReminder": "",
+    "otherNightReminder": "Give a thumbs up if the SIRAJ holder is good, thumbs down if evil.",
+    "reminders": [],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
+    "id": "crierbrass",
+    "name": "Crier",
+    "team": "townsfolk",
+    "ability": "Each night*, choose a player: you learn if they woke tonight.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/crierbrass.png?v=1796872215",
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/crierbrass_flip.png?v=1796872215"
+    ],
+    "flavor": "Up before the dawn call, and sees exactly who else is.",
+    "firstNight": 0,
+    "otherNight": 16,
+    "firstNightReminder": "",
+    "otherNightReminder": "The Crier chooses a player: nod if they woke tonight.",
+    "reminders": [],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
+    "id": "qadibrass",
+    "name": "Qadi",
+    "team": "townsfolk",
+    "ability": "Each night*, choose a player who nominated today: you learn if they are evil.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/qadibrass.png?v=1796872214",
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/qadibrass_flip.png?v=1796872215"
+    ],
+    "flavor": "Hears every accusation, and remembers who made it.",
+    "firstNight": 0,
+    "otherNight": 11,
+    "firstNightReminder": "",
+    "otherNightReminder": "The Qadi chooses a player who nominated today: nod if they are evil.",
+    "reminders": [],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
+    "id": "janissarybrass",
+    "name": "Janissary",
+    "team": "townsfolk",
+    "ability": "Each night*, choose a player (not yourself): if the Demon chooses them tonight, you die instead.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/janissarybrass.png?v=1796872214",
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/janissarybrass_flip.png?v=1796872215"
+    ],
+    "flavor": "Sworn to the throne, which is a very large thing to stand in front of.",
+    "firstNight": 0,
+    "otherNight": 4,
+    "firstNightReminder": "",
+    "otherNightReminder": "The Janissary chooses a player: mark them GUARDED.",
+    "reminders": [
+      "Guarded"
+    ],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
+    "id": "chamberlainbrass",
+    "name": "Chamberlain",
+    "team": "townsfolk",
+    "ability": "Each day, you may publicly take the Siraj from its holder.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/chamberlainbrass.png?v=1796872215",
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/chamberlainbrass_flip.png?v=1796872214"
+    ],
+    "flavor": "Keeper of the palace keys, and of anything else he decides is palace property.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "firstNightReminder": "",
+    "otherNightReminder": "",
+    "reminders": [],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
+    "id": "dervishbrass",
+    "name": "Dervish",
+    "team": "townsfolk",
+    "ability": "Once per game, during the day, publicly choose a player: if they are a Minion, they are drunk for the rest of the game.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/dervishbrass.png?v=1796872215",
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/dervishbrass_flip.png?v=1796872214"
+    ],
+    "flavor": "Spins until the world stops making sense. Then points.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "firstNightReminder": "",
+    "otherNightReminder": "",
+    "reminders": [
+      "Drunk",
+      "No ability"
+    ],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
+    "id": "calligrapherbrass",
+    "name": "Calligrapher",
+    "team": "townsfolk",
+    "ability": "Once per game, during the day, privately tell the Storyteller a player & a character: tonight, you learn if that is correct.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/calligrapherbrass.png?v=1796872214",
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/calligrapherbrass_flip.png?v=1796872214"
+    ],
+    "flavor": "Writes it down slowly, so that it is true.",
+    "firstNight": 0,
+    "otherNight": 15,
+    "firstNightReminder": "",
+    "otherNightReminder": "If the Calligrapher named a player and character today, nod if it is correct.",
+    "reminders": [
+      "No ability"
+    ],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
+    "id": "emirbrass",
+    "name": "Emir",
+    "team": "townsfolk",
+    "ability": "If you hold the Siraj, you may make 2 wishes each night.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/emirbrass.png?v=1796872215",
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/emirbrass_flip.png?v=1796872214"
+    ],
+    "flavor": "Rich men don't ask the Siraj for less.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "firstNightReminder": "",
+    "otherNightReminder": "",
+    "reminders": [],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
+    "id": "narratorbrass",
+    "name": "Narrator",
+    "team": "townsfolk",
+    "ability": "The Demon can't kill you. If you are alive on the 5th day, good wins.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/narratorbrass.png?v=1796872214",
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/narratorbrass_flip.png?v=1796872215"
+    ],
+    "flavor": "And if the Sultan liked this one, wait until he hears tomorrow's.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "firstNightReminder": "",
+    "otherNightReminder": "",
+    "reminders": [],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
+    "id": "pretenderbrass",
+    "name": "Pretender",
+    "team": "outsider",
+    "ability": "You do not know you are the Pretender. You think you are the Narrator, but you are not.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/pretenderbrass.png?v=1796872214",
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/pretenderbrass_flip.png?v=1796872215"
+    ],
+    "flavor": "Tells a lovely story. Just not the right one.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "firstNightReminder": "",
+    "otherNightReminder": "",
+    "reminders": [],
+    "remindersGlobal": [
+      "Is the Pretender"
+    ],
+    "setup": false,
+    "special": [
+      {
+        "type": "selection",
+        "name": "bag-disabled"
+      },
+      {
+        "type": "reveal",
+        "name": "replace-character"
+      }
+    ]
+  },
+  {
+    "id": "debtorbrass",
+    "name": "Debtor",
+    "team": "outsider",
+    "ability": "If you die, the Siraj loses a wish.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/debtorbrass.png?v=1796872215",
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/debtorbrass_flip.png?v=1796872215"
+    ],
+    "flavor": "Wished himself out of debt once. The lamp is still collecting.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "firstNightReminder": "",
+    "otherNightReminder": "",
+    "reminders": [
+      "Wish lost"
+    ],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
+    "id": "sultanabrass",
+    "name": "Sultana",
+    "team": "outsider",
+    "ability": "If you die, the Demon can kill the Narrator.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/sultanabrass.png?v=1796872214",
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/sultanabrass_flip.png?v=1796872215"
+    ],
+    "flavor": "The last wife who listened to the stories. The Sultan's patience lived in her.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "firstNightReminder": "",
+    "otherNightReminder": "",
+    "reminders": [
+      "Narrator exposed"
+    ],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
+    "id": "urchinbrass",
+    "name": "Urchin",
+    "team": "outsider",
+    "ability": "If you hold the Siraj, your wishes give false information.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/urchinbrass.png?v=1796872214",
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/urchinbrass_flip.png?v=1796872214"
+    ],
+    "flavor": "Found it in the gutter. Finders keepers.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "firstNightReminder": "",
+    "otherNightReminder": "",
+    "reminders": [],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
+    "id": "brigandbrass",
+    "name": "Brigand",
+    "team": "minion",
+    "ability": "You start knowing the other Brigands. Each night, choose a player: if they hold the Siraj, you take it. [+0 to +2 Brigands]",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/brigandbrass.png?v=1796872215",
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/brigandbrass_flip.png?v=1796872214"
+    ],
+    "flavor": "Forty of them, and every one swears he was at home.",
+    "firstNight": 4,
+    "otherNight": 2,
+    "firstNightReminder": "Wake the Brigands together: they see each other. They choose a player: if they hold the SIRAJ, it moves to the Brigand.",
+    "otherNightReminder": "Each Brigand chooses a player: if they hold the SIRAJ, move it to that Brigand.",
+    "reminders": [],
+    "remindersGlobal": [],
+    "setup": true,
+    "special": [
+      {
+        "type": "selection",
+        "name": "bag-duplicate"
+      }
+    ]
+  },
+  {
+    "id": "enchanterbrass",
+    "name": "Enchanter",
+    "team": "minion",
+    "ability": "Each night, choose a player: they are poisoned until dusk tomorrow. If they hold the Siraj, you make their wishes tonight.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/enchanterbrass.png?v=1796872214",
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/enchanterbrass_flip.png?v=1796872215"
+    ],
+    "flavor": "One word in the right ear, and a prince is a donkey.",
+    "firstNight": 3,
+    "otherNight": 1,
+    "firstNightReminder": "The Enchanter chooses a player: mark them POISONED. If they hold the SIRAJ, the Enchanter wishes instead tonight.",
+    "otherNightReminder": "The Enchanter chooses a player: mark them POISONED. If they hold the SIRAJ, the Enchanter wishes instead tonight.",
+    "reminders": [
+      "Poisoned"
+    ],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
+    "id": "tempterbrass",
+    "name": "Tempter",
+    "team": "minion",
+    "ability": "Once per game, at night*, choose a player: if they are a Townsfolk, they turn evil.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/tempterbrass.png?v=1796872214",
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/tempterbrass_flip.png?v=1796872215"
+    ],
+    "flavor": "Offers gold, then a palace, then whatever you were thinking of just now.",
+    "firstNight": 0,
+    "otherNight": 3,
+    "firstNightReminder": "",
+    "otherNightReminder": "The Tempter may choose a player: if they are a Townsfolk, wake them and show YOU ARE and the evil thumbs down.",
+    "reminders": [
+      "Evil",
+      "No ability"
+    ],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
+    "id": "headsmanbrass",
+    "name": "Headsman",
+    "team": "minion",
+    "ability": "If the Narrator is executed, evil wins.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/headsmanbrass.png?v=1796872215",
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/headsmanbrass_flip.png?v=1796872214"
+    ],
+    "flavor": "Has heard a thousand stories. Hasn't liked one yet.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "firstNightReminder": "",
+    "otherNightReminder": "",
+    "reminders": [],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
+    "id": "sultanbrass",
+    "name": "Sultan",
+    "team": "demon",
+    "ability": "Each night*, choose a player: they die. You can kill the Narrator.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/sultanbrass.png?v=1796872214",
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/sultanbrass_flip.png?v=1796872214"
+    ],
+    "flavor": "Every morning a new bride. Every night a new story. Something has to give.",
+    "firstNight": 0,
+    "otherNight": 5,
+    "firstNightReminder": "",
+    "otherNightReminder": "The Sultan chooses a player: they die (even the Narrator).",
+    "reminders": [
+      "Dead"
+    ],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
+    "id": "simoombrass",
+    "name": "Simoom",
+    "team": "demon",
+    "ability": "Each night*, choose a player: they die. Dead good players register as evil. [+1 Outsider]",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/simoombrass.png?v=1796872214",
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/simoombrass_flip.png?v=1796872214"
+    ],
+    "flavor": "The hot wind buries a caravan, then the tracks, then the story of the caravan.",
+    "firstNight": 0,
+    "otherNight": 7,
+    "firstNightReminder": "",
+    "otherNightReminder": "The Simoom chooses a player: they die.",
+    "reminders": [
+      "Dead"
+    ],
+    "remindersGlobal": [],
+    "setup": true
+  },
+  {
+    "id": "maridbrass",
+    "name": "Marid",
+    "team": "demon",
+    "ability": "Each night*, choose a player: they die. If an evil player holds the Siraj, choose 2 players instead. [-1 Outsider]",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/maridbrass.png?v=1796872215",
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/maridbrass_flip.png?v=1796872214"
+    ],
+    "flavor": "Granted three wishes once. Kept the third.",
+    "firstNight": 0,
+    "otherNight": 6,
+    "firstNightReminder": "",
+    "otherNightReminder": "The Marid chooses a player: they die. If an evil player holds the SIRAJ, they choose 2.",
+    "reminders": [
+      "Dead",
+      "Dead"
+    ],
+    "remindersGlobal": [],
+    "setup": true
+  },
+  {
+    "id": "caravaneerbrass",
+    "name": "Caravaneer",
+    "team": "traveller",
+    "ability": "Each day, you may publicly choose a player: tonight, they can't die.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/caravaneerbrass.png?v=1796872214",
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/caravaneerbrass_good.png?v=1796872214",
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/caravaneerbrass_evil.png?v=1796872214"
+    ],
+    "flavor": "Passing through. Taking one passenger out of town, no questions asked.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "firstNightReminder": "",
+    "otherNightReminder": "",
+    "reminders": [
+      "Safe"
+    ],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
+    "id": "raiderbrass",
+    "name": "Raider",
+    "team": "traveller",
+    "ability": "Once per game, during the day, publicly take the Siraj.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/raiderbrass.png?v=1796872214",
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/raiderbrass_good.png?v=1796872214",
+      "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/raiderbrass_evil.png?v=1796872214"
+    ],
+    "flavor": "Rides in, grabs the shiniest thing, rides out.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "firstNightReminder": "",
+    "otherNightReminder": "",
+    "reminders": [
+      "No ability"
+    ],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
+    "id": "sirajbrass",
+    "name": "Siraj",
+    "team": "loric",
+    "ability": "A player starts with the Siraj. Each day, its holder must publicly give it away. Each night, the holder may wish to learn a player's character. [3 wishes]",
+    "image": "https://chasedcampus.github.io/botc-scripts/i/the-brass-city/sirajbrass.png?v=1796872214",
+    "flavor": "Rub it gently. It remembers everyone who ever has.",
+    "firstNight": 5,
+    "otherNight": 8,
+    "firstNightReminder": "Wake the SIRAJ holder: they may choose a player. Show that player's character token and mark a WISH USED.",
+    "otherNightReminder": "If wishes remain, wake the SIRAJ holder: they may choose a player. Show that player's character token and mark a WISH USED.",
+    "reminders": [
+      "Siraj",
+      "Wish used",
+      "Wish used",
+      "Wish used"
+    ],
+    "remindersGlobal": [],
+    "setup": false
+  }
+]
