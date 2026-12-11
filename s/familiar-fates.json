@@ -1,0 +1,509 @@
+[
+  {
+    "id": "_meta",
+    "name": "Familiar Fates: A Tale of Twins",
+    "author": "Austin",
+    "almanac": "https://www.bloodstar.xyz/p/austinwendler/v/almanac.html"
+  },
+  {
+    "id": "bardff",
+    "name": "Bard",
+    "team": "townsfolk",
+    "ability": "You start knowing a false statement: if it becomes true, you die tonight. You are safe from the Demon.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/bardff.png?v=1796951272",
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/bardff_flip.png?v=1796951272"
+    ],
+    "flavor": "O Sing me a song of sadness, then sing me a song of glee...sing me a song of treachery, of murder first degree. ♪",
+    "firstNight": 16,
+    "otherNight": 8,
+    "firstNightReminder": "Show the Bard a false statement.",
+    "otherNightReminder": "If the Bard's statement became true, the Bard dies.",
+    "reminders": [
+      "Safe",
+      "Dead"
+    ]
+  },
+  {
+    "id": "divaff",
+    "name": "Diva",
+    "team": "townsfolk",
+    "ability": "You start knowing the highest number of Townsfolk seated next to each other. You register as an Outsider.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/divaff.png?v=1796951272",
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/divaff_flip.png?v=1796951273"
+    ],
+    "flavor": "Don't fret -- I won't dig up your past anymore than I must. The spotlight they put on you, it's quite warm, wouldn't you say?",
+    "firstNight": 17,
+    "otherNight": 0,
+    "firstNightReminder": "Show the Diva the highest number of Townsfolk seated next to each other.",
+    "reminders": []
+  },
+  {
+    "id": "demonologistff",
+    "name": "Demonologist",
+    "team": "townsfolk",
+    "ability": "You start knowing a not in play Demon: if the Demon kills you, they become that Demon. You learn if the Demon changes type & you can't die by execution if the Demon voted.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/demonologistff.png?v=1796951272",
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/demonologistff_flip.png?v=1796951272"
+    ],
+    "flavor": "beep...beep...BEEEEEEEEEEEEEEEP.... *muffled static*",
+    "firstNight": 18,
+    "otherNight": 20,
+    "firstNightReminder": "Show the Demonologist a not-in-play Demon character token.",
+    "otherNightReminder": "If the Demon changed character type, wake the Demonologist and tell them.",
+    "reminders": [
+      "Demon Voted"
+    ]
+  },
+  {
+    "id": "commodoreff",
+    "name": "Commodore",
+    "team": "townsfolk",
+    "ability": "Each night, choose a living player: either you or they are reversed until dusk. You are sober, healthy & can't die.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/commodoreff.png?v=1796951273",
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/commodoreff_flip.png?v=1796951272"
+    ],
+    "flavor": "Way hay, and up she rises, early in the morning! Early in the morning she does rise, whoa ho!",
+    "firstNight": 15,
+    "otherNight": 4,
+    "firstNightReminder": "The Commodore chooses a living player: mark either the Commodore or that player REVERSED.",
+    "otherNightReminder": "The Commodore chooses a living player: mark either the Commodore or that player REVERSED.",
+    "reminders": [
+      "Reversed",
+      "Drunk"
+    ]
+  },
+  {
+    "id": "seerff",
+    "name": "Seer",
+    "team": "townsfolk",
+    "ability": "Each night, for each Minion in play, you learn the next clockwise player's character type. You don't know where it starts. [+0 to +1 Outsider]",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/seerff.png?v=1796951272",
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/seerff_flip.png?v=1796951272"
+    ],
+    "flavor": "Every single thing I thought I knew has fallen out of view - is it blindness I'm condemned to?",
+    "firstNight": 22,
+    "otherNight": 22,
+    "firstNightReminder": "Show the Seer the character type of the first player in their chain.",
+    "otherNightReminder": "Show the Seer the character type of the next player(s) clockwise in their chain.",
+    "reminders": [],
+    "setup": true
+  },
+  {
+    "id": "choreographerff",
+    "name": "Choreographer",
+    "team": "townsfolk",
+    "ability": "Each night, you learn a secret word or phrase. Each day, if only good players said it publicly, they can't die today or tonight. If you said it publicly, you are drunk.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/choreographerff.png?v=1796951273",
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/choreographerff_flip.png?v=1796951273"
+    ],
+    "flavor": "Bravo, my friend, bravo! This crowd, they've not seen such a performance in ages. Astounding, brilliant, breathtaking, truly.",
+    "firstNight": 20,
+    "otherNight": 23,
+    "firstNightReminder": "Show the Choreographer today's secret word or phrase.",
+    "otherNightReminder": "Show the Choreographer today's secret word or phrase.",
+    "reminders": [
+      "Safe"
+    ]
+  },
+  {
+    "id": "shamanff",
+    "name": "Shaman",
+    "team": "townsfolk",
+    "ability": "Each night, choose a player not yet chosen (not yourself): tomorrow you may visit the Storyteller to learn a true statement about them if they were good, or a false one if they were evil.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/shamanff.png?v=1796951272",
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/shamanff_flip.png?v=1796951272"
+    ],
+    "firstNight": 21,
+    "otherNight": 21,
+    "firstNightReminder": "The Shaman chooses a player not yet chosen: mark them CHOSEN.",
+    "otherNightReminder": "The Shaman chooses a player not yet chosen: mark them CHOSEN.",
+    "reminders": [
+      "Chosen"
+    ]
+  },
+  {
+    "id": "architectff",
+    "name": "Architect",
+    "team": "townsfolk",
+    "ability": "Each night*, point clockwise or counter-clockwise: a player the Demon chooses tonight moves one spot in that direction. This fails if the Demon is one of their neighbors.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/architectff.png?v=1796951273",
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/architectff_flip.png?v=1796951272"
+    ],
+    "flavor": "It's all in my design. These projections are not merely speculation, but His will realized. Can't you see?",
+    "firstNight": 0,
+    "otherNight": 26,
+    "otherNightReminder": "The Architect points clockwise or counter-clockwise: a player the Demon chooses tonight moves one seat that way.",
+    "reminders": []
+  },
+  {
+    "id": "scholarff",
+    "name": "Scholar",
+    "team": "townsfolk",
+    "ability": "Each day, you must visit the Storyteller to learn a question: tonight, if you answer wrong, you die.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/scholarff.png?v=1796951272",
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/scholarff_flip.png?v=1796951272"
+    ],
+    "flavor": "If our life is but a spark in the eyes of Gods, let us blind them at least once.",
+    "firstNight": 0,
+    "otherNight": 9,
+    "otherNightReminder": "Wake the Scholar: they answer today's question. If wrong, they die.",
+    "reminders": []
+  },
+  {
+    "id": "sorcererff",
+    "name": "Sorcerer",
+    "team": "townsfolk",
+    "ability": "Each day, if you were mad that you were a not in play character, you might become that character tonight. Your ability might be altered if you become a Minion or Demon character.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/sorcererff.png?v=1796951272",
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/sorcererff_flip.png?v=1796951272"
+    ],
+    "flavor": "ENDTHING-ABA-KINGLIGHT-CH-OLDLIGHT-THEMKIN-O-CH. THINKFLOW-ABA-DREAM-UNCONTAIN-THIR-UNGROWTH-ENDLIFE.",
+    "firstNight": 0,
+    "otherNight": 2,
+    "otherNightReminder": "If the Sorcerer was mad about a not-in-play character today, they might become it: wake them and show the new character token.",
+    "reminders": []
+  },
+  {
+    "id": "dreamcatcherff",
+    "name": "Dreamcatcher",
+    "team": "townsfolk",
+    "ability": "Once per game, at night*, choose a player: if good, they die, even if for some reason they could not. A player you kill keeps their ability while you live (even if you are drunk or poisoned).",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/dreamcatcherff.png?v=1796951272",
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/dreamcatcherff_flip.png?v=1796951272"
+    ],
+    "flavor": "These petals...so white. Do you see them too, watching me from wherever you are? Perhaps dreams aren't such bad things after all...",
+    "firstNight": 0,
+    "otherNight": 10,
+    "otherNightReminder": "The Dreamcatcher may choose a player: if good, they die (and keep their ability while the Dreamcatcher lives).",
+    "reminders": [
+      "Dead"
+    ]
+  },
+  {
+    "id": "martyrff",
+    "name": "Martyr",
+    "team": "townsfolk",
+    "ability": "You might not die if nominated and executed by an evil player: if this happens when only 3 players live, your team wins. Another player might die instead if you die at night.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/martyrff.png?v=1796951273",
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/martyrff_flip.png?v=1796951272"
+    ],
+    "flavor": "Perhaps it is truer to say that martyrs create faith than to say that faith creates martyrs.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "reminders": [
+      "Safe"
+    ]
+  },
+  {
+    "id": "poetff",
+    "name": "Poet",
+    "team": "townsfolk",
+    "ability": "You start by learning a secret word or phrase. Each night*, you learn if a Minion said it publicly today.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/poetff.png?v=1796951272",
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/poetff_flip.png?v=1796951273"
+    ],
+    "flavor": "The sunset showers her in light and fractures into sparkling rays but the people all fall silent when her golden veil escapes. She reaches out to grab it as it fades beneath her eyes and starts to resent the stars that slowly pierce the night...",
+    "firstNight": 19,
+    "otherNight": 25,
+    "firstNightReminder": "Show the Poet their secret word or phrase.",
+    "otherNightReminder": "Nod if a Minion said the Poet's secret word or phrase publicly today.",
+    "reminders": [
+      "Said"
+    ]
+  },
+  {
+    "id": "barbarianff",
+    "name": "Barbarian",
+    "team": "townsfolk",
+    "ability": "The 1st time the Demon kills you, you don't die & are woken to choose a player (different than last time): if they are evil, your ability is refreshed.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/barbarianff.png?v=1796951272",
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/barbarianff_flip.png?v=1796951271"
+    ],
+    "flavor": "Hmmm...tiny thing. Far you climb to get here.",
+    "firstNight": 0,
+    "otherNight": 16,
+    "otherNightReminder": "If the Demon attacked the Barbarian for the 1st time, they do not die: they choose a player. If evil, their ability is refreshed.",
+    "reminders": [
+      "No Ability"
+    ]
+  },
+  {
+    "id": "bartenderff",
+    "name": "Bartender",
+    "team": "outsider",
+    "ability": "Each night, 1 player is drunk, even if you are dead. While you live, each night, learn which player is currently drunk.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/bartenderff.png?v=1796951273",
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/bartenderff_flip.png?v=1796951272"
+    ],
+    "firstNight": 14,
+    "otherNight": 7,
+    "firstNightReminder": "Mark a player DRUNK. Wake the Bartender: point to the drunk player.",
+    "otherNightReminder": "Move the DRUNK reminder to a player. If the Bartender is alive, wake them: point to the drunk player.",
+    "reminders": [
+      "Drunk"
+    ]
+  },
+  {
+    "id": "doppelgangerff",
+    "name": "Doppelganger",
+    "team": "outsider",
+    "ability": "You think you are an in-play good character but you are not. You might swap characters with the character you copied if reversed.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/doppelgangerff.png?v=1796951272",
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/doppelgangerff_flip.png?v=1796951272"
+    ],
+    "flavor": "A wonderful thing to have, a face. Not a thing with which we are all blessed. For this kingdom's faceless, I shall provide.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "reminders": [],
+    "remindersGlobal": [
+      "Is the Doppelganger"
+    ],
+    "special": [
+      {
+        "type": "selection",
+        "name": "bag-disabled"
+      },
+      {
+        "type": "reveal",
+        "name": "replace-character"
+      }
+    ]
+  },
+  {
+    "id": "occultistff",
+    "name": "Occultist",
+    "team": "outsider",
+    "ability": "If there are no living Outsiders, all but 3 players die (even if you are dead). 1 minute later, the player with the most players pointing at them dies. [+1 Outsider]",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/occultistff.png?v=1796951272",
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/occultistff_flip.png?v=1796951272"
+    ],
+    "flavor": "Tick...tick...tick...tick...",
+    "firstNight": 0,
+    "otherNight": 24,
+    "otherNightReminder": "If no Outsiders live, all but 3 players die.",
+    "reminders": [],
+    "setup": true,
+    "special": [
+      {
+        "name": "pointing",
+        "type": "ability",
+        "time": "day"
+      }
+    ]
+  },
+  {
+    "id": "vigilanteff",
+    "name": "Vigilante",
+    "team": "outsider",
+    "ability": "If no Minions live, you become an evil Minion. You can't die.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/vigilanteff.png?v=1796951271",
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/vigilanteff_flip.png?v=1796951272"
+    ],
+    "flavor": "Have you met them, my former legion? Their bodies all shambling around, so mindless and empty. And I'm still alive to witness their pathetic demise. Ahhh, fate can be such a wonderful thing!",
+    "firstNight": 0,
+    "otherNight": 19,
+    "otherNightReminder": "If no Minions live, wake the Vigilante: they become an evil Minion.",
+    "reminders": []
+  },
+  {
+    "id": "seancerff",
+    "name": "Seancer",
+    "team": "outsider",
+    "ability": "The Demon knows what your ability is but you don't. Each day, privately guess what it is: if correct, you lose your ability. If you are executed, your ability might function after death.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/seancerff.png?v=1796951272",
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/seancerff_flip.png?v=1796951272"
+    ],
+    "firstNight": 23,
+    "otherNight": 18,
+    "firstNightReminder": "Wake the Demon: show them the Seancer's ability.",
+    "otherNightReminder": "If the Seancer was executed, their ability might act tonight.",
+    "reminders": [
+      "Chosen"
+    ]
+  },
+  {
+    "id": "oniff",
+    "name": "Oni",
+    "team": "minion",
+    "ability": "Each night, choose a player: their ability's effect is reversed until dusk, if possible. If it would have no effect, they are poisoned until dusk.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/oniff.png?v=1796951272",
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/oniff_flip.png?v=1796951272"
+    ],
+    "flavor": "Sinners pull saints into their thrall 'til ages past and kingdom's fall, and caps and crowns may turn to dust, but the Mighty Oni readjusts.",
+    "firstNight": 12,
+    "otherNight": 5,
+    "firstNightReminder": "The Oni chooses a player: mark them REVERSED (or POISONED if reversing has no effect).",
+    "otherNightReminder": "The Oni chooses a player: mark them REVERSED (or POISONED if reversing has no effect).",
+    "reminders": [
+      "Reversed",
+      "Poisoned",
+      "Has Ability"
+    ]
+  },
+  {
+    "id": "freyjaff",
+    "name": "Freyja",
+    "team": "minion",
+    "ability": "Each night, choose a player and a character: they register as that character & alignment until dusk. You register as an opposing character, type & alignment.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/freyjaff.png?v=1796951272",
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/freyjaff_flip.png?v=1796951272"
+    ],
+    "flavor": "Do I seem prisoner here? If so, it's not by any choice but my own. These bindings about me -- you see -- I've chosen to erect. I shall not falter.",
+    "firstNight": 13,
+    "otherNight": 6,
+    "firstNightReminder": "The Freyja chooses a player and a character: mark them MISREGISTERED.",
+    "otherNightReminder": "The Freyja chooses a player and a character: mark them MISREGISTERED.",
+    "reminders": [
+      "Misregistered",
+      "Has Ability"
+    ]
+  },
+  {
+    "id": "damballaff",
+    "name": "Damballa",
+    "team": "minion",
+    "ability": "Each night, choose 2 players: they swap characters until dusk. If a new Demon is made, the swap is permanent & deaths tonight are arbitrary. You can't die if you are good.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/damballaff.png?v=1796951272",
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/damballaff_flip.png?v=1796951272"
+    ],
+    "flavor": "Can't do anything right, can you lot? Come, give it here now. I'll do it myself.",
+    "firstNight": 11,
+    "otherNight": 3,
+    "firstNightReminder": "The Damballa chooses 2 players: swap their characters until dusk.",
+    "otherNightReminder": "The Damballa chooses 2 players: swap their characters until dusk.",
+    "reminders": [
+      "Has Ability"
+    ]
+  },
+  {
+    "id": "sniperff",
+    "name": "Sniper",
+    "team": "minion",
+    "ability": "Each night*, if an evil player died today or tonight, choose a player: they die. [-1 to +1 Outsider]",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/sniperff.png?v=1796951271",
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/sniperff_flip.png?v=1796951273"
+    ],
+    "flavor": "Any victory against death is always temporary. Know this, and you'll know peace.",
+    "firstNight": 0,
+    "otherNight": 15,
+    "otherNightReminder": "If an evil player died today or tonight, the Sniper chooses a player: they die.",
+    "reminders": [
+      "Dead",
+      "Has Ability"
+    ],
+    "setup": true
+  },
+  {
+    "id": "necrodancerff",
+    "name": "Necrodancer",
+    "team": "minion",
+    "ability": "You can't die by execution. The 1st time you are executed, tonight choose a player: they gain & you lose this ability. You might register as good & as a Townsfolk.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/necrodancerff.png?v=1796951272",
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/necrodancerff_flip.png?v=1796951273"
+    ],
+    "flavor": "Dance and die, and live forever. ♪ Come on, sing along now! Dance and die, and live forever. Dance and die... ♪",
+    "firstNight": 0,
+    "otherNight": 17,
+    "otherNightReminder": "If the Necrodancer was executed today for the 1st time, they choose a player: that player gains the ability.",
+    "reminders": [
+      "Does Not Die",
+      "Has Ability",
+      "Has No Ability"
+    ]
+  },
+  {
+    "id": "mayqueenff",
+    "name": "May Queen",
+    "team": "demon",
+    "ability": "Each night*, even if you are dead, choose a player: if they are a Townsfolk, they die. The 1st player to nominate you (not yourself) \"is the Demon\" instead of you. [-1 Outsider]",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/mayqueenff.png?v=1796951272",
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/mayqueenff_flip.png?v=1796951272"
+    ],
+    "flavor": "On this, the day of our deity of reciprocity, we gather to give special thanks to our treasured Sun. As an offering for our Father, we will today surrender nine *human* lives. As Hårga takes, so Hårga also gives. Thus, for every newblood sacrificed, we will dedicate one of our own.",
+    "firstNight": 0,
+    "otherNight": 12,
+    "otherNightReminder": "The May Queen chooses a player: if they are a Townsfolk, they die.",
+    "reminders": [
+      "is the Demon",
+      "Dead"
+    ],
+    "setup": true
+  },
+  {
+    "id": "odinff",
+    "name": "Odin",
+    "team": "demon",
+    "ability": "Each night*, choose 2 players: if at least 1 is evil, both die; otherwise, 1 dies. Outsiders register as evil & as Minions or Demons to all characters (including you). [+1 Outsider]",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/odinff.png?v=1796951272",
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/odinff_flip.png?v=1796951272"
+    ],
+    "flavor": "Fighting for \"honor\" or \"loyalty\"? You may as well be fighting for dust. If you want to kill, do it for your own sake.",
+    "firstNight": 0,
+    "otherNight": 13,
+    "otherNightReminder": "The Odin chooses 2 players: if at least 1 is evil, both die; otherwise 1 dies.",
+    "reminders": [
+      "Dead"
+    ],
+    "setup": true
+  },
+  {
+    "id": "shapeshifterff",
+    "name": "Shapeshifter",
+    "team": "demon",
+    "ability": "Each night*, choose a player: they die. If you kill yourself this way, a Minion becomes a different Demon & Minions can choose new Minion characters, but the 1st time you die, you don't.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/shapeshifterff.png?v=1796951273",
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/shapeshifterff_flip.png?v=1796951272"
+    ],
+    "firstNight": 0,
+    "otherNight": 11,
+    "otherNightReminder": "The Shapeshifter chooses a player: they die. If the Shapeshifter chose themselves, a Minion becomes a different Demon and Minions may choose new Minion characters.",
+    "reminders": [
+      "Safe"
+    ]
+  },
+  {
+    "id": "lokiff",
+    "name": "Loki",
+    "team": "demon",
+    "ability": "You have the abilities of at least 1 out of play Minion. Each night*, a player might die for each time you woke. [-1 Minion, 1 good character is evil & knows you]",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/lokiff.png?v=1796951272",
+      "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/lokiff_flip.png?v=1796951272"
+    ],
+    "flavor": "Wanderers seeking death: welcome. May you find swift end upon our claws. Know that there is no place we cannot see within these walls.",
+    "firstNight": 0,
+    "otherNight": 14,
+    "otherNightReminder": "Resolve the Loki's Minion abilities: a player might die for each time the Loki woke.",
+    "reminders": [
+      "Dead"
+    ],
+    "setup": true
+  }
+]
