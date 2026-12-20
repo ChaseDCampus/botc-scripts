@@ -21,7 +21,7 @@
       "Rachel Ping"
     ],
     "setup": true,
-    "flavor": "Born 8 Mar: ♓ Pisces"
+    "flavor": "\"Three stones, three secrets. A Pisces sees right through all of them.\""
   },
   {
     "id": "ayshastc",
@@ -38,7 +38,7 @@
     "reminders": [
       "Aysha Known"
     ],
-    "flavor": "Born 2 Apr: ♈ Aries"
+    "flavor": "\"I know exactly who you are. An Aries never forgets a face.\""
   },
   {
     "id": "kenziestc",
@@ -54,7 +54,7 @@
     "firstNightReminder": "Kenzie chooses 2 players: show how many of them are poisoned.",
     "otherNightReminder": "Kenzie chooses 2 players: show how many of them are poisoned.",
     "reminders": [],
-    "flavor": "Born 6 Aug: ♌ Leo"
+    "flavor": "\"Every salon has a little poison in it. A Leo always knows which chair.\""
   },
   {
     "id": "christianstc",
@@ -73,7 +73,7 @@
       "Selected by Christian",
       "Selected by Christian"
     ],
-    "flavor": "Born 6 Dec: ♐ Sagittarius"
+    "flavor": "\"Two votes is a sample size. Sagittarians love a good experiment.\""
   },
   {
     "id": "dwightstc",
@@ -92,7 +92,7 @@
       "Swap Advantages",
       "No Ability"
     ],
-    "flavor": "Born 30 Aug: ♍ Virgo"
+    "flavor": "\"Advantages are just spreadsheets with consequences. A Virgo keeps the spreadsheet.\""
   },
   {
     "id": "gabbystc",
@@ -110,7 +110,7 @@
     "reminders": [
       "Gabby Red Herring"
     ],
-    "flavor": "Born 23 Mar: ♈ Aries"
+    "flavor": "\"One of your friends isn't what they seem. Trust an Aries on this.\""
   },
   {
     "id": "xanderstc",
@@ -128,7 +128,7 @@
     "reminders": [
       "Protected"
     ],
-    "flavor": "Born 11 Aug: ♌ Leo"
+    "flavor": "\"Say the magic words and you're safe. A Leo looks after those who listen.\""
   },
   {
     "id": "austinstc",
@@ -148,7 +148,7 @@
       "Austin Ping"
     ],
     "setup": true,
-    "flavor": "Born 23 Oct: ♏ Scorpio"
+    "flavor": "\"I gave up a sandwich for this. A Scorpio always collects.\""
   },
   {
     "id": "brandostc",
@@ -163,7 +163,7 @@
     "otherNight": 30,
     "otherNightReminder": "If a player was executed today, show Brando their character type.",
     "reminders": [],
-    "flavor": "Born 9 Jun: ♊ Gemini"
+    "flavor": "\"Who went home last night? A Gemini always has two theories.\""
   },
   {
     "id": "yamyamstc",
@@ -180,7 +180,7 @@
     "reminders": [
       "Rumour Death"
     ],
-    "flavor": "Born 11 Jul: ♋ Cancer"
+    "flavor": "\"Honey, if two of us said it, it must be true. Cancers just feel these things.\""
   },
   {
     "id": "tiffanystc",
@@ -196,7 +196,7 @@
     "reminders": [
       "No Ability"
     ],
-    "flavor": "Born 8 Feb: ♒ Aquarius"
+    "flavor": "\"I see you. An Aquarius calls it like it is.\""
   },
   {
     "id": "kishanstc",
@@ -214,7 +214,7 @@
       "Kishan Protected",
       "Kishan Poisoned"
     ],
-    "flavor": "Born 3 Jul: ♋ Cancer"
+    "flavor": "\"Even from the jury bench, a Cancer looks after their people.\""
   },
   {
     "id": "heidistc",
@@ -228,7 +228,7 @@
     "firstNight": 0,
     "otherNight": 0,
     "reminders": [],
-    "flavor": "Born 27 Jan: ♒ Aquarius"
+    "flavor": "\"Rock, paper, scissors? Please. Aquarius beats everything.\""
   },
   {
     "id": "genevievestc",
@@ -246,7 +246,7 @@
     "reminders": [
       "Poisoned"
     ],
-    "flavor": "Born 4 Jun: ♊ Gemini"
+    "flavor": "\"Whose side am I on? A Gemini never fully decides.\""
   },
   {
     "id": "emilystc",
@@ -264,7 +264,7 @@
       "Emily Rumour",
       "Drunk"
     ],
-    "flavor": "Born 6 Oct: ♎ Libra"
+    "flavor": "\"I'm just being honest. Libras weigh every word. Mostly.\""
   },
   {
     "id": "katurahstc",
@@ -280,7 +280,7 @@
     "reminders": [
       "Katurah Target"
     ],
-    "flavor": "Born 3 Sep: ♍ Virgo"
+    "flavor": "\"Once a Virgo decides you're the problem, you're the problem.\""
   },
   {
     "id": "teenystc",
@@ -294,7 +294,7 @@
     "firstNight": 0,
     "otherNight": 0,
     "reminders": [],
-    "flavor": "Born 28 Aug: ♍ Virgo",
+    "flavor": "\"Wait, I'm the what? A Virgo would have read the rules.\"",
     "remindersGlobal": [
       "Is the Teeny"
     ],
@@ -326,7 +326,7 @@
       "Phrase",
       "Shan Poisoned"
     ],
-    "flavor": "Born 11 Mar: ♓ Pisces"
+    "flavor": "\"Words have power, child. A Pisces chooses them carefully.\""
   },
   {
     "id": "venusstc",
@@ -345,7 +345,7 @@
       "Venus Poisoned",
       "No Ability"
     ],
-    "flavor": "Born 12 Feb: ♒ Aquarius"
+    "flavor": "\"You voted for me? Noted. An Aquarius never forgets a ballot.\""
   },
   {
     "id": "jessestc",
@@ -360,7 +360,7 @@
     "otherNight": 25,
     "otherNightReminder": "Jesse chooses a player: show their character token.",
     "reminders": [],
-    "flavor": "Born 29 Nov: ♐ Sagittarius"
+    "flavor": "\"Learn the board, then take the crown. Sagittarians aim high.\""
   },
   {
     "id": "omarstc",
@@ -378,7 +378,7 @@
       "Rumour Death"
     ],
     "setup": true,
-    "flavor": "Born 24 Oct: ♏ Scorpio"
+    "flavor": "\"Repeat a rumour often enough and someone pays for it. Very Scorpio.\""
   },
   {
     "id": "alligablerstc",
@@ -397,7 +397,7 @@
       "Alligabler Kill"
     ],
     "setup": true,
-    "flavor": "Born 4 Sep: ♍ Virgo"
+    "flavor": "\"If I go down, someone else gets the jaws. A Virgo plans the succession.\""
   },
   {
     "id": "maryannestc",
@@ -415,7 +415,7 @@
       "Registers as Evil",
       "Maryanne Kill"
     ],
-    "flavor": "Born 1 Jan: ♑ Capricorn"
+    "flavor": "\"Bad things happen when I'm around. Capricorns just keep smiling.\""
   },
   {
     "id": "deestc",
@@ -434,7 +434,7 @@
       "Dee Kill"
     ],
     "setup": true,
-    "flavor": "Born 2 Oct: ♎ Libra"
+    "flavor": "\"Choose your Minions like an alliance. Libras like balance, not mercy.\""
   },
   {
     "id": "qstc",
@@ -453,7 +453,7 @@
       "Die",
       "Dead"
     ],
-    "flavor": "Born 8 Mar: ♓ Pisces"
+    "flavor": "\"Live or die? A Pisces turns every choice into a game.\""
   },
   {
     "id": "charliestc",
@@ -472,7 +472,7 @@
     "reminders": [
       "Taylor Lyric"
     ],
-    "flavor": "Born 22 Dec: ♑ Capricorn"
+    "flavor": "\"Every Swiftie has a favourite lyric. This Capricorn has a whole list.\""
   },
   {
     "id": "kendrastc",
@@ -486,10 +486,10 @@
     ],
     "firstNight": 21,
     "otherNight": 37,
-    "firstNightReminder": "Show Kendra the star sign of an in-play character of a different character type than last night (each character's sign is in its flavor line).",
-    "otherNightReminder": "Show Kendra the star sign of an in-play character of a different character type than last night (each character's sign is in its flavor line).",
+    "firstNightReminder": "Show Kendra the star sign of an in-play character of a different character type than last night (each character's sign is named in its flavor text).",
+    "otherNightReminder": "Show Kendra the star sign of an in-play character of a different character type than last night (each character's sign is named in its flavor text).",
     "reminders": [],
-    "flavor": "Born 25 Sep: ♎ Libra"
+    "flavor": "\"The stars never lie. As a Libra, I would know.\""
   },
   {
     "id": "erikastc",
@@ -507,7 +507,7 @@
     "reminders": [
       "No Ability"
     ],
-    "flavor": "Born 20 Jul: ♋ Cancer"
+    "flavor": "\"It isn't over until this Cancer says it's over.\""
   },
   {
     "id": "angelinastc",
@@ -522,7 +522,7 @@
     "firstNight": 0,
     "otherNight": 0,
     "reminders": [],
-    "flavor": "Born 6 Jul: ♋ Cancer"
+    "flavor": "\"May I please have your ability? A Cancer always asks nicely.\""
   },
   {
     "id": "laurelstc",
@@ -537,7 +537,7 @@
     "firstNight": 0,
     "otherNight": 0,
     "reminders": [],
-    "flavor": "Born 29 Feb: ♓ Pisces"
+    "flavor": "\"When it's tied, a Pisces decides.\""
   },
   {
     "id": "amuletstc",
