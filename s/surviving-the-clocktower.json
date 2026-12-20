@@ -9,10 +9,10 @@
     "id": "rachelstc",
     "name": "Rachel",
     "team": "townsfolk",
-    "ability": "You start knowing three players, each is a different character type. [+1 Outsider]",
+    "ability": "You start knowing 3 players: each is a different character type. [+1 Outsider]",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/rachelstc.png?v=1797800618",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/rachelstc_flip.png?v=1797800619"
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/rachelstc.png?v=1797801702",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/rachelstc_flip.png?v=1797801703"
     ],
     "firstNight": 14,
     "otherNight": 0,
@@ -20,47 +20,50 @@
     "reminders": [
       "Rachel Ping"
     ],
-    "setup": true
+    "setup": true,
+    "flavor": "Born 8 Mar: ♓ Pisces"
   },
   {
     "id": "ayshastc",
     "name": "Aysha",
     "team": "townsfolk",
-    "ability": "You start knowing the role of one good player; if they are executed, you may also die.",
+    "ability": "You start knowing a good player & their character. If they are executed, you might die too.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/ayshastc.png?v=1797800618",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/ayshastc_flip.png?v=1797800618"
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/ayshastc.png?v=1797801703",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/ayshastc_flip.png?v=1797801703"
     ],
     "firstNight": 15,
     "otherNight": 0,
     "firstNightReminder": "Point to a good player and show Aysha their character token. Mark them AYSHA KNOWN.",
     "reminders": [
       "Aysha Known"
-    ]
+    ],
+    "flavor": "Born 2 Apr: ♈ Aries"
   },
   {
     "id": "kenziestc",
     "name": "Kenzie",
     "team": "townsfolk",
-    "ability": "Each night, pick two players: you learn how many are poisoned.",
+    "ability": "Each night, choose 2 players: you learn how many are poisoned.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/kenziestc.png?v=1797800619",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/kenziestc_flip.png?v=1797800618"
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/kenziestc.png?v=1797801703",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/kenziestc_flip.png?v=1797801703"
     ],
     "firstNight": 19,
     "otherNight": 34,
     "firstNightReminder": "Kenzie chooses 2 players: show how many of them are poisoned.",
     "otherNightReminder": "Kenzie chooses 2 players: show how many of them are poisoned.",
-    "reminders": []
+    "reminders": [],
+    "flavor": "Born 6 Aug: ♌ Leo"
   },
   {
     "id": "christianstc",
     "name": "Christian",
     "team": "townsfolk",
-    "ability": "Each night, select two players; the following night, you learn how many evil votes they received if nominated.",
+    "ability": "Each night, choose 2 players: the next night, you learn how many evil players voted for them.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/christianstc.png?v=1797800619",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/christianstc_flip.png?v=1797800618"
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/christianstc.png?v=1797801704",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/christianstc_flip.png?v=1797801702"
     ],
     "firstNight": 18,
     "otherNight": 33,
@@ -69,33 +72,17 @@
     "reminders": [
       "Selected by Christian",
       "Selected by Christian"
-    ]
-  },
-  {
-    "id": "gabbystc",
-    "name": "Gabby",
-    "team": "townsfolk",
-    "ability": "Each night, pick a player: you learn how many of their neighbours are evil. One good player registers as evil for you.",
-    "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/gabbystc.png?v=1797800618",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/gabbystc_flip.png?v=1797800618"
     ],
-    "firstNight": 17,
-    "otherNight": 32,
-    "firstNightReminder": "Gabby chooses a player: show how many of their neighbours are evil.",
-    "otherNightReminder": "Gabby chooses a player: show how many of their neighbours are evil.",
-    "reminders": [
-      "Gabby Red Herring"
-    ]
+    "flavor": "Born 6 Dec: ♐ Sagittarius"
   },
   {
     "id": "dwightstc",
     "name": "Dwight",
     "team": "townsfolk",
-    "ability": "Each night, you learn how many advantages are in play; once per game, choose two players who must swap any advantages.",
+    "ability": "Each night, you learn how many advantages are in play. Once per game, at night, choose 2 players: they swap advantages.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/dwightstc.png?v=1797800618",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/dwightstc_flip.png?v=1797800618"
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/dwightstc.png?v=1797801703",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/dwightstc_flip.png?v=1797801702"
     ],
     "firstNight": 20,
     "otherNight": 35,
@@ -104,16 +91,53 @@
     "reminders": [
       "Swap Advantages",
       "No Ability"
-    ]
+    ],
+    "flavor": "Born 30 Aug: ♍ Virgo"
+  },
+  {
+    "id": "gabbystc",
+    "name": "Gabby",
+    "team": "townsfolk",
+    "ability": "Each night, choose a player: you learn how many of their neighbours are evil. There is a good player that registers as evil to you.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/gabbystc.png?v=1797801702",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/gabbystc_flip.png?v=1797801702"
+    ],
+    "firstNight": 17,
+    "otherNight": 32,
+    "firstNightReminder": "Gabby chooses a player: show how many of their neighbours are evil.",
+    "otherNightReminder": "Gabby chooses a player: show how many of their neighbours are evil.",
+    "reminders": [
+      "Gabby Red Herring"
+    ],
+    "flavor": "Born 23 Mar: ♈ Aries"
+  },
+  {
+    "id": "xanderstc",
+    "name": "Xander",
+    "team": "townsfolk",
+    "ability": "Each night, you learn a secret phrase. Tomorrow, the first other player to say it during nominations is sober & healthy until dawn.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/xanderstc.png?v=1797801703",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/xanderstc_flip.png?v=1797801703"
+    ],
+    "firstNight": 12,
+    "otherNight": 13,
+    "firstNightReminder": "Show Xander today's secret phrase.",
+    "otherNightReminder": "Show Xander today's secret phrase. The first other player to say it today is protected from poison tonight.",
+    "reminders": [
+      "Protected"
+    ],
+    "flavor": "Born 11 Aug: ♌ Leo"
   },
   {
     "id": "austinstc",
     "name": "Austin",
     "team": "townsfolk",
-    "ability": "Each night, you learn one player who has an amulet. If you nominate and execute one of these players, you gain a sandwich advantage. [+Amulet]",
+    "ability": "Each night, you learn a player who holds the Amulet. If you nominate one of them & they are executed, you gain an advantage. [+Amulet]",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/austinstc.png?v=1797800619",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/austinstc_flip.png?v=1797800619"
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/austinstc.png?v=1797801704",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/austinstc_flip.png?v=1797801703"
     ],
     "firstNight": 16,
     "otherNight": 31,
@@ -123,78 +147,65 @@
       "Sandwich",
       "Austin Ping"
     ],
-    "setup": true
+    "setup": true,
+    "flavor": "Born 23 Oct: ♏ Scorpio"
   },
   {
     "id": "brandostc",
     "name": "Brando",
     "team": "townsfolk",
-    "ability": "Each night*, you learn which character type died by execution that day.",
+    "ability": "Each night*, you learn which character type died by execution today.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/brandostc.png?v=1797800618",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/brandostc_flip.png?v=1797800619"
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/brandostc.png?v=1797801702",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/brandostc_flip.png?v=1797801704"
     ],
     "firstNight": 0,
     "otherNight": 30,
     "otherNightReminder": "If a player was executed today, show Brando their character type.",
-    "reminders": []
-  },
-  {
-    "id": "xanderstc",
-    "name": "Xander",
-    "team": "townsfolk",
-    "ability": "Each day, you learn a secret phrase; each day, the first other player to say the phrase at TC will be protected from poison that night.",
-    "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/xanderstc.png?v=1797800618",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/xanderstc_flip.png?v=1797800618"
-    ],
-    "firstNight": 12,
-    "otherNight": 13,
-    "firstNightReminder": "Show Xander today's secret phrase.",
-    "otherNightReminder": "Show Xander today's secret phrase. The first other player to say it today is protected from poison tonight.",
-    "reminders": [
-      "Protected"
-    ]
+    "reminders": [],
+    "flavor": "Born 9 Jun: ♊ Gemini"
   },
   {
     "id": "yamyamstc",
     "name": "Yam Yam",
     "team": "townsfolk",
-    "ability": "Each day, share a rumour at Tribal Council. If at least one other player shares the same rumour and it is true, one player will die that night.",
+    "ability": "Each day, you may make a public statement during nominations. If another player makes the same statement & it was true, a player dies tonight.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/yamyamstc.png?v=1797800619",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/yamyamstc_flip.png?v=1797800618"
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/yamyamstc.png?v=1797801703",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/yamyamstc_flip.png?v=1797801702"
     ],
     "firstNight": 0,
     "otherNight": 26,
     "otherNightReminder": "If another player shared Yam Yam's rumour today and it was true, a player dies.",
     "reminders": [
       "Rumour Death"
-    ]
+    ],
+    "flavor": "Born 11 Jul: ♋ Cancer"
   },
   {
     "id": "tiffanystc",
     "name": "Tiffany",
     "team": "townsfolk",
-    "ability": "Once per game, at TC, call out one player as evil; if evil, they die immediately.",
+    "ability": "Once per game, during nominations, publicly choose a player: if they are evil, they die.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/tiffanystc.png?v=1797800619",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/tiffanystc_flip.png?v=1797800618"
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/tiffanystc.png?v=1797801704",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/tiffanystc_flip.png?v=1797801702"
     ],
     "firstNight": 0,
     "otherNight": 0,
     "reminders": [
       "No Ability"
-    ]
+    ],
+    "flavor": "Born 8 Feb: ♒ Aquarius"
   },
   {
     "id": "kishanstc",
     "name": "Kishan",
     "team": "townsfolk",
-    "ability": "If you are killed at night, you wake each subsequent night and choose a player to haunt (poison) or protect from the Demon that night.",
+    "ability": "If you die at night, from now on, each night, choose a player & whether they are poisoned or safe from the Demon tonight.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/kishanstc.png?v=1797800618",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/kishanstc_flip.png?v=1797800618"
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/kishanstc.png?v=1797801702",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/kishanstc_flip.png?v=1797801702"
     ],
     "firstNight": 0,
     "otherNight": 14,
@@ -202,29 +213,31 @@
     "reminders": [
       "Kishan Protected",
       "Kishan Poisoned"
-    ]
+    ],
+    "flavor": "Born 3 Jul: ♋ Cancer"
   },
   {
     "id": "heidistc",
     "name": "Heidi",
     "team": "townsfolk",
-    "ability": "If the Demon tries to kill you, play Fire-Water-Paper secretly; if you win or tie, someone else dies instead.",
+    "ability": "If the Demon kills you, secretly play roshambo with them: if you win or tie, another player dies instead.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/heidistc.png?v=1797800618",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/heidistc_flip.png?v=1797800619"
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/heidistc.png?v=1797801702",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/heidistc_flip.png?v=1797801703"
     ],
     "firstNight": 0,
     "otherNight": 0,
-    "reminders": []
+    "reminders": [],
+    "flavor": "Born 27 Jan: ♒ Aquarius"
   },
   {
     "id": "genevievestc",
     "name": "Genevieve",
     "team": "outsider",
-    "ability": "Each night, choose a player to poison (not yourself). If you poison the Demon, you become evil.",
+    "ability": "Each night, choose a player (not yourself): they are poisoned. If you choose the Demon, you become evil.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/genevievestc.png?v=1797800618",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/genevievestc_flip.png?v=1797800618"
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/genevievestc.png?v=1797801702",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/genevievestc_flip.png?v=1797801703"
     ],
     "firstNight": 10,
     "otherNight": 10,
@@ -232,16 +245,17 @@
     "otherNightReminder": "Genevieve chooses a player (not themself): they are POISONED. If they chose the Demon, Genevieve becomes evil: show them the YOU ARE token and a thumbs down.",
     "reminders": [
       "Poisoned"
-    ]
+    ],
+    "flavor": "Born 4 Jun: ♊ Gemini"
   },
   {
     "id": "emilystc",
     "name": "Emily",
     "team": "outsider",
-    "ability": "Each day, share a rumour that includes at least two people (not yourself). That night, one of them will be drunk.",
+    "ability": "Each day, make a public statement about 2 or more players (not yourself). Tonight, 1 of them is drunk until dawn.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/emilystc.png?v=1797800619",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/emilystc_flip.png?v=1797800619"
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/emilystc.png?v=1797801703",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/emilystc_flip.png?v=1797801703"
     ],
     "firstNight": 0,
     "otherNight": 8,
@@ -249,35 +263,38 @@
     "reminders": [
       "Emily Rumour",
       "Drunk"
-    ]
+    ],
+    "flavor": "Born 6 Oct: ♎ Libra"
   },
   {
     "id": "katurahstc",
     "name": "Katurah",
     "team": "outsider",
-    "ability": "You are mad that a player of your choice is evil; each round, you must vote for them until they are executed and you pick a new target.",
+    "ability": "You are mad that a player of your choice is evil. Each day, you must vote for them until they are executed, then choose a new player.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/katurahstc.png?v=1797800619",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/katurahstc_flip.png?v=1797800619"
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/katurahstc.png?v=1797801704",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/katurahstc_flip.png?v=1797801703"
     ],
     "firstNight": 0,
     "otherNight": 0,
     "reminders": [
       "Katurah Target"
-    ]
+    ],
+    "flavor": "Born 3 Sep: ♍ Virgo"
   },
   {
     "id": "teenystc",
     "name": "Teeny",
     "team": "outsider",
-    "ability": "You think you are a Townsfolk but you are drunk and may register as evil.",
+    "ability": "You do not know you are the Teeny. You think you are a Townsfolk character, but you are not & might register as evil.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/teenystc.png?v=1797800618",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/teenystc_flip.png?v=1797800618"
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/teenystc.png?v=1797801702",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/teenystc_flip.png?v=1797801703"
     ],
     "firstNight": 0,
     "otherNight": 0,
     "reminders": [],
+    "flavor": "Born 28 Aug: ♍ Virgo",
     "remindersGlobal": [
       "Is the Teeny"
     ],
@@ -296,10 +313,10 @@
     "id": "shanstc",
     "name": "Shan",
     "team": "minion",
-    "ability": "Each night, pick a player and a phrase; if they say that phrase in the next TC they die that night; if you say the phrase at TC, they are poisoned that night.",
+    "ability": "Each night, choose a player & a phrase. If they say it during nominations tomorrow, they die tonight. If you say it, they are poisoned tonight.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/shanstc.png?v=1797800618",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/shanstc_flip.png?v=1797800619"
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/shanstc.png?v=1797801702",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/shanstc_flip.png?v=1797801703"
     ],
     "firstNight": 11,
     "otherNight": 12,
@@ -308,30 +325,17 @@
     "reminders": [
       "Phrase",
       "Shan Poisoned"
-    ]
-  },
-  {
-    "id": "jessestc",
-    "name": "Jesse",
-    "team": "minion",
-    "ability": "Each night*, select a player and learn their role. If you nominate and execute the Demon, you become the Demon.",
-    "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/jessestc.png?v=1797800619",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/jessestc_flip.png?v=1797800618"
     ],
-    "firstNight": 0,
-    "otherNight": 25,
-    "otherNightReminder": "Jesse chooses a player: show their character token.",
-    "reminders": []
+    "flavor": "Born 11 Mar: ♓ Pisces"
   },
   {
     "id": "venusstc",
     "name": "Venus",
     "team": "minion",
-    "ability": "Each night*, you may poison any player who voted for you that day; once per game, you may kill one of the players who voted for you instead.",
+    "ability": "Each night*, you may choose a player who voted for you today: they are poisoned. Once per game, you may kill them instead.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/venusstc.png?v=1797800619",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/venusstc_flip.png?v=1797800619"
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/venusstc.png?v=1797801703",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/venusstc_flip.png?v=1797801703"
     ],
     "firstNight": 0,
     "otherNight": 11,
@@ -340,16 +344,32 @@
       "Venus Kill",
       "Venus Poisoned",
       "No Ability"
-    ]
+    ],
+    "flavor": "Born 12 Feb: ♒ Aquarius"
+  },
+  {
+    "id": "jessestc",
+    "name": "Jesse",
+    "team": "minion",
+    "ability": "Each night*, choose a player: you learn their character. If you nominate the Demon & they are executed, you become the Demon.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/jessestc.png?v=1797801704",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/jessestc_flip.png?v=1797801703"
+    ],
+    "firstNight": 0,
+    "otherNight": 25,
+    "otherNightReminder": "Jesse chooses a player: show their character token.",
+    "reminders": [],
+    "flavor": "Born 29 Nov: ♐ Sagittarius"
   },
   {
     "id": "omarstc",
     "name": "Omar",
     "team": "minion",
-    "ability": "Each day, share a rumour at Tribal Council. If at least one other player shares the same rumour and the statement is false, one player will die that night. [+0 to +2 Outsiders]",
+    "ability": "Each day, you may make a statement during nominations. If another player makes the same statement & it was false, a player dies tonight. [+0 to +2 Outsiders]",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/omarstc.png?v=1797800618",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/omarstc_flip.png?v=1797800619"
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/omarstc.png?v=1797801702",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/omarstc_flip.png?v=1797801704"
     ],
     "firstNight": 0,
     "otherNight": 27,
@@ -357,16 +377,17 @@
     "reminders": [
       "Rumour Death"
     ],
-    "setup": true
+    "setup": true,
+    "flavor": "Born 24 Oct: ♏ Scorpio"
   },
   {
     "id": "alligablerstc",
     "name": "Alligabler",
     "team": "demon",
-    "ability": "Each night*, kill a player and select one Minion to become the Demon if you die. [+0 or +1 Outsider]",
+    "ability": "Each night*, choose a player: they die. Choose a Minion: if you die, they become the Demon. [+0 or +1 Outsider]",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/alligablerstc.png?v=1797800619",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/alligablerstc_flip.png?v=1797800618"
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/alligablerstc.png?v=1797801704",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/alligablerstc_flip.png?v=1797801703"
     ],
     "firstNight": 0,
     "otherNight": 21,
@@ -375,16 +396,17 @@
       "Demon Back-Up",
       "Alligabler Kill"
     ],
-    "setup": true
+    "setup": true,
+    "flavor": "Born 4 Sep: ♍ Virgo"
   },
   {
     "id": "maryannestc",
     "name": "Maryanne",
     "team": "demon",
-    "ability": "Each night*, select one player to kill and one player to register as evil until dusk; if you kill yourself, a Minion becomes the Demon.",
+    "ability": "Each night*, choose a player: they die. Choose another player: they register as evil until dusk. If you kill yourself, a Minion becomes the Demon.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/maryannestc.png?v=1797800619",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/maryannestc_flip.png?v=1797800618"
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/maryannestc.png?v=1797801703",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/maryannestc_flip.png?v=1797801702"
     ],
     "firstNight": 0,
     "otherNight": 23,
@@ -392,16 +414,17 @@
     "reminders": [
       "Registers as Evil",
       "Maryanne Kill"
-    ]
+    ],
+    "flavor": "Born 1 Jan: ♑ Capricorn"
   },
   {
     "id": "deestc",
     "name": "Dee",
     "team": "demon",
-    "ability": "Each night*, kill a player and poison one of their alive neighbours until your next kill. You select one of your Minions. [-? Outsiders]",
+    "ability": "Each night*, choose a player: they die, & 1 of their living neighbours is poisoned until your next kill. You choose 1 of your Minions. [-? Outsiders]",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/deestc.png?v=1797800619",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/deestc_flip.png?v=1797800619"
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/deestc.png?v=1797801704",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/deestc_flip.png?v=1797801703"
     ],
     "firstNight": 0,
     "otherNight": 20,
@@ -410,35 +433,37 @@
       "Poisoned",
       "Dee Kill"
     ],
-    "setup": true
+    "setup": true,
+    "flavor": "Born 2 Oct: ♎ Libra"
   },
   {
     "id": "qstc",
     "name": "Q",
     "team": "demon",
-    "ability": "Each night*, pick three players to play hide and seek; players who select seek die but learn one player who is not the Demon; if all players select hide, all 3 die. You learn the role of one player who selected seek.",
+    "ability": "Each night*, choose 3 players: each picks live or die. If die, they learn a non-Demon player & die. If all pick live, all 3 die. You learn 1 of their characters.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/qstc.png?v=1797800619",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/qstc_flip.png?v=1797800619"
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/qstc.png?v=1797801703",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/qstc_flip.png?v=1797801704"
     ],
     "firstNight": 0,
     "otherNight": 22,
-    "otherNightReminder": "Q chooses 3 players: wake each to choose hide or seek. Seekers die and learn a player who is not the Demon; if all hide, all 3 die. Show Q the character of one seeker.",
+    "otherNightReminder": "Q chooses 3 players: wake each to pick live or die. Those who pick die learn a player who is not the Demon, then die; if all pick live, all 3 die. Show Q the character of one who picked die.",
     "reminders": [
-      "Hide",
-      "Seek",
+      "Live",
+      "Die",
       "Dead"
-    ]
+    ],
+    "flavor": "Born 8 Mar: ♓ Pisces"
   },
   {
     "id": "charliestc",
     "name": "Charlie",
     "team": "traveller",
-    "ability": "You start knowing a secret lyric from a Taylor Swift song. Each night, you learn the role of the first person who said this lyric at Tribal Council; one or both of you may die.",
+    "ability": "You start knowing a secret Taylor Swift lyric. Each night*, you learn the character of the first player to say it during nominations. 1 or both of you might die.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/charliestc.png?v=1797800619",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/charliestc_good.png?v=1797800619",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/charliestc_evil.png?v=1797800618"
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/charliestc.png?v=1797801703",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/charliestc_good.png?v=1797801704",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/charliestc_evil.png?v=1797801703"
     ],
     "firstNight": 13,
     "otherNight": 36,
@@ -446,108 +471,96 @@
     "otherNightReminder": "Show Charlie the character of the first player to say the lyric at Tribal Council. Either or both might die.",
     "reminders": [
       "Taylor Lyric"
-    ]
+    ],
+    "flavor": "Born 22 Dec: ♑ Capricorn"
   },
   {
     "id": "kendrastc",
     "name": "Kendra",
     "team": "traveller",
-    "ability": "Each night, you learn the star sign of the player of a different character type; once per game, you may verify the star sign of one player with the ST.",
+    "ability": "Each night, you learn the star sign of an in-play character of a different character type than last night.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/kendrastc.png?v=1797800619",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/kendrastc_good.png?v=1797800618",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/kendrastc_evil.png?v=1797800619"
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/kendrastc.png?v=1797801703",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/kendrastc_good.png?v=1797801702",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/kendrastc_evil.png?v=1797801703"
     ],
     "firstNight": 21,
     "otherNight": 37,
-    "firstNightReminder": "Show Kendra the star sign of a player of a different character type.",
-    "otherNightReminder": "Show Kendra the star sign of a player of a different character type.",
-    "reminders": [
-      "No Ability"
-    ]
-  },
-  {
-    "id": "angelinastc",
-    "name": "Angelina",
-    "team": "traveller",
-    "ability": "At Tribal Council, ask any player about to be executed if you may please have their ability; if they agree, you gain their ability until the next day.",
-    "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/angelinastc.png?v=1797800619",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/angelinastc_good.png?v=1797800618",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/angelinastc_evil.png?v=1797800619"
-    ],
-    "firstNight": 0,
-    "otherNight": 0,
-    "reminders": []
+    "firstNightReminder": "Show Kendra the star sign of an in-play character of a different character type than last night (each character's sign is in its flavor line).",
+    "otherNightReminder": "Show Kendra the star sign of an in-play character of a different character type than last night (each character's sign is in its flavor line).",
+    "reminders": [],
+    "flavor": "Born 25 Sep: ♎ Libra"
   },
   {
     "id": "erikastc",
     "name": "Erika",
     "team": "traveller",
-    "ability": "Once per game, at night, reverse the result of the previous execution.",
+    "ability": "Once per game, at night*, you may undo today's execution: the executed player is alive again.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/erikastc.png?v=1797800619",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/erikastc_good.png?v=1797800618",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/erikastc_evil.png?v=1797800619"
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/erikastc.png?v=1797801703",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/erikastc_good.png?v=1797801703",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/erikastc_evil.png?v=1797801704"
     ],
     "firstNight": 0,
     "otherNight": 5,
     "otherNightReminder": "Erika may reverse the result of today's execution.",
     "reminders": [
       "No Ability"
-    ]
+    ],
+    "flavor": "Born 20 Jul: ♋ Cancer"
+  },
+  {
+    "id": "angelinastc",
+    "name": "Angelina",
+    "team": "traveller",
+    "ability": "You have the ability of the recently killed executee, if they said yes when you asked \"May I please have your ability?\" during nominations.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/angelinastc.png?v=1797801703",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/angelinastc_good.png?v=1797801702",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/angelinastc_evil.png?v=1797801703"
+    ],
+    "firstNight": 0,
+    "otherNight": 0,
+    "reminders": [],
+    "flavor": "Born 6 Jul: ♋ Cancer"
   },
   {
     "id": "laurelstc",
     "name": "Laurel",
     "team": "traveller",
-    "ability": "If any vote ties, you must break it and choose one of the players to execute.",
+    "ability": "If the vote is tied, you choose which tied player is executed.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/laurelstc.png?v=1797800619",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/laurelstc_good.png?v=1797800619",
-      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/laurelstc_evil.png?v=1797800618"
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/laurelstc.png?v=1797801703",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/laurelstc_good.png?v=1797801703",
+      "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/laurelstc_evil.png?v=1797801702"
     ],
     "firstNight": 0,
     "otherNight": 0,
-    "reminders": []
+    "reminders": [],
+    "flavor": "Born 29 Feb: ♓ Pisces"
   },
   {
-    "id": "shotinthedarkstc",
-    "name": "Shot in the Dark",
+    "id": "amuletstc",
+    "name": "Amulet",
     "team": "loric",
-    "ability": "Once per game, at TC or before night, a player can play their SITD - if the ST rolls a 6 they cannot be executed or die. Players who use their shot may not vote at the next TC. Valid up to Final 5.",
-    "image": "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/shotinthedarkstc.png?v=1797800618",
+    "ability": "If in play, 2 good & 1 evil share the Amulet. Each night*, if 5 or more players are alive, each living holder chooses a player: if all match, they die. Once only.",
+    "image": "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/amuletstc.png?v=1797801703",
     "firstNight": 0,
-    "otherNight": 0,
+    "otherNight": 15,
+    "otherNightReminder": "Wake the living Amulet holders: they choose a player. If they all agree, that player dies and the Amulet is spent.",
     "reminders": [
-      "Shot in the Dark",
-      "Shot in the Dark",
-      "Shot in the Dark",
-      "Shot in the Dark",
-      "Shot in the Dark",
-      "Shot in the Dark",
-      "Shot in the Dark",
-      "Shot in the Dark",
-      "Shot in the Dark",
-      "Shot in the Dark",
-      "Shot in the Dark",
-      "Shot in the Dark",
-      "Shot in the Dark",
-      "Shot in the Dark",
-      "Shot in the Dark",
-      "Shot in the Dark",
-      "Shot in the Dark",
-      "Shot in the Dark",
-      "Shot in the Dark",
-      "Shot in the Dark"
+      "Amulet",
+      "Amulet",
+      "Amulet",
+      "Amulet Kill"
     ]
   },
   {
     "id": "idolstc",
     "name": "Idol",
     "team": "loric",
-    "ability": "Idols may be unlocked through storyteller clues – once per game they may be played to avoid death or execution. Valid up to Final 5.",
-    "image": "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/idolstc.png?v=1797800619",
+    "ability": "The Storyteller might set riddles & challenges to win Idols. Before nominations, if 5 or more players are alive, a player may use 1 for an extra life until dawn.",
+    "image": "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/idolstc.png?v=1797801703",
     "firstNight": 0,
     "otherNight": 0,
     "reminders": [
@@ -559,19 +572,62 @@
     ]
   },
   {
-    "id": "amuletstc",
-    "name": "Amulet",
+    "id": "ballotstc",
+    "name": "Ballot",
     "team": "loric",
-    "ability": "Three players (2 good; 1 evil) may share an amulet. Each night*, living amulet holders are woken to choose a player; if they all agree, that player dies and the amulet is spent. Valid up to Final 5.",
-    "image": "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/amuletstc.png?v=1797800619",
+    "ability": "Players marked No Vote can't vote until tomorrow.",
+    "image": "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/ballotstc.png?v=1797801703",
     "firstNight": 0,
-    "otherNight": 15,
-    "otherNightReminder": "Wake the living Amulet holders: they choose a player. If they all agree, that player dies and the Amulet is spent.",
+    "otherNight": 0,
     "reminders": [
-      "Amulet",
-      "Amulet",
-      "Amulet",
-      "Amulet Kill"
+      "No Vote",
+      "No Vote",
+      "No Vote",
+      "No Vote",
+      "No Vote"
+    ],
+    "special": [
+      {
+        "type": "vote",
+        "name": "multiplier",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "id": "shotinthedarkstc",
+    "name": "Shot in the Dark",
+    "team": "loric",
+    "ability": "Before nominations, if 5 or more players are alive, a player may use their 1 Shot: they can't vote until tomorrow. 1 in 6 times, they can't die until dawn.",
+    "image": "https://chasedcampus.github.io/botc-scripts/i/surviving-the-clocktower/shotinthedarkstc.png?v=1797801702",
+    "firstNight": 0,
+    "otherNight": 0,
+    "reminders": [
+      "No Shot",
+      "No Shot",
+      "No Shot",
+      "No Shot",
+      "No Shot",
+      "No Shot",
+      "No Shot",
+      "No Shot",
+      "No Shot",
+      "No Shot",
+      "No Shot",
+      "No Shot",
+      "No Shot",
+      "No Shot",
+      "No Shot",
+      "No Shot",
+      "No Shot",
+      "No Shot",
+      "No Shot",
+      "No Shot"
+    ],
+    "remindersGlobal": [
+      "Safe",
+      "Safe",
+      "Safe"
     ]
   }
 ]
