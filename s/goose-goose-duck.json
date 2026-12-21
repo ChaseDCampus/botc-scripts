@@ -848,9 +848,9 @@
   {
     "id": "silencergoosegooseduck",
     "name": "Silencer",
-    "team": "fabled",
+    "team": "loric",
     "ability": "Each day, up to half the living players (rounded up & Travellers don’t count) may communicate using bird noises.",
-    "image": "https://chasedcampus.github.io/botc-scripts/i/goose-goose-duck/silencergoosegooseduck.png?v=1793588502",
+    "image": "https://chasedcampus.github.io/botc-scripts/i/goose-goose-duck/silencergoosegooseduck.png?v=1797893961",
     "flavor": "The air is thick with suspicion—and the haunting echo of chirps. No more words. Only tweets.",
     "firstNight": 0,
     "otherNight": 0,
@@ -872,9 +872,9 @@
   {
     "id": "assassingoosegooseduck",
     "name": "Assassin",
-    "team": "fabled",
+    "team": "loric",
     "ability": "Once per game, during the day, a player may publicly guess every Goose and who each thinks they are. If all correct, they choose a player: that player dies.",
-    "image": "https://chasedcampus.github.io/botc-scripts/i/goose-goose-duck/assassingoosegooseduck.png?v=1793588502",
+    "image": "https://chasedcampus.github.io/botc-scripts/i/goose-goose-duck/assassingoosegooseduck.png?v=1797893961",
     "flavor": "One strike, one chance. Know your prey, or perish in shame.",
     "firstNight": 0,
     "otherNight": 0,
