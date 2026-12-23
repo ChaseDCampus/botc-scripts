@@ -191,6 +191,26 @@
     "setup": false
   },
   {
+    "id": "perzothatisarhap",
+    "name": "Perzo",
+    "team": "townsfolk",
+    "ability": "Each night*, learn if a specific player nominated today. If you guess (once) who it is, learn the evil characters in play.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/thats-another-rhap/perzothatisarhap.png?v=1793855856",
+      "https://chasedcampus.github.io/botc-scripts/i/thats-another-rhap/perzothatisarhap_flip.png?v=1793855858"
+    ],
+    "firstNight": 11,
+    "otherNight": 16,
+    "firstNightReminder": "Mark a player (not the Perzo) CONNECTION.",
+    "otherNightReminder": "Nod if the CONNECTION nominated today. If the Perzo guessed correctly today, show every in-play evil character token.",
+    "reminders": [
+      "Connection",
+      "No Ability"
+    ],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
     "id": "noahthatisarhap",
     "name": "Noah",
     "team": "townsfolk",
@@ -224,26 +244,6 @@
     "firstNightReminder": "",
     "otherNightReminder": "If the Alec named a player today, give a finger signal.",
     "reminders": [],
-    "remindersGlobal": [],
-    "setup": false
-  },
-  {
-    "id": "perzothatisarhap",
-    "name": "Perzo",
-    "team": "townsfolk",
-    "ability": "Each night*, learn if a specific player nominated today. If you guess (once) who it is, learn the evil characters in play.",
-    "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/thats-another-rhap/perzothatisarhap.png?v=1793855856",
-      "https://chasedcampus.github.io/botc-scripts/i/thats-another-rhap/perzothatisarhap_flip.png?v=1793855858"
-    ],
-    "firstNight": 11,
-    "otherNight": 16,
-    "firstNightReminder": "Mark a player (not the Perzo) CONNECTION.",
-    "otherNightReminder": "Nod if the CONNECTION nominated today. If the Perzo guessed correctly today, show every in-play evil character token.",
-    "reminders": [
-      "Connection",
-      "No Ability"
-    ],
     "remindersGlobal": [],
     "setup": false
   },
