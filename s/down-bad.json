@@ -237,31 +237,6 @@
     ]
   },
   {
-    "id": "egg",
-    "name": "Egg",
-    "team": "townsfolk",
-    "ability": "On your 3rd night, choose a Townsfolk character: if it is not in play, you become that character.",
-    "flavor": "I don't know why I keep picking the girl character in every single game. No reason. Anyway, ask me again in three nights.",
-    "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/down-bad/egg.png?v=1793489115",
-      "https://chasedcampus.github.io/botc-scripts/i/down-bad/egg_flip.png?v=1793489114"
-    ],
-    "firstNight": 0,
-    "firstNightReminder": "",
-    "otherNight": 5,
-    "otherNightReminder": "On the Egg's 3rd night only: they point to a Townsfolk on the character sheet. If it is not in play, swap their token for it and nod (if it acts at night, they may act tonight). If it is in play, shake your head: they stay the Egg.",
-    "reminders": [
-      "Cracked"
-    ],
-    "setup": false,
-    "special": [
-      {
-        "type": "reveal",
-        "name": "replace-character"
-      }
-    ]
-  },
-  {
     "id": "bear",
     "name": "Bear",
     "team": "townsfolk",
@@ -302,6 +277,31 @@
       "Understudy For"
     ],
     "setup": false
+  },
+  {
+    "id": "egg",
+    "name": "Egg",
+    "team": "townsfolk",
+    "ability": "On your 3rd night, choose a Townsfolk character: if it is not in play, you become that character.",
+    "flavor": "I don't know why I keep picking the girl character in every single game. No reason. Anyway, ask me again in three nights.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/down-bad/egg.png?v=1793489115",
+      "https://chasedcampus.github.io/botc-scripts/i/down-bad/egg_flip.png?v=1793489114"
+    ],
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 5,
+    "otherNightReminder": "On the Egg's 3rd night only: they point to a Townsfolk on the character sheet. If it is not in play, swap their token for it and nod (if it acts at night, they may act tonight). If it is in play, shake your head: they stay the Egg.",
+    "reminders": [
+      "Cracked"
+    ],
+    "setup": false,
+    "special": [
+      {
+        "type": "reveal",
+        "name": "replace-character"
+      }
+    ]
   },
   {
     "id": "closetcase",
