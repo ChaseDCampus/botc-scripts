@@ -193,26 +193,6 @@
     "setup": false
   },
   {
-    "id": "lipsticknewyears",
-    "name": "Lipstick",
-    "team": "townsfolk",
-    "ability": "At midnight (night 3), choose a player: you each learn the other's character, and neither of you can die tonight.",
-    "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/champagne-and-regrets/lipsticknewyears.png?v=1793584520",
-      "https://chasedcampus.github.io/botc-scripts/i/champagne-and-regrets/lipsticknewyears_flip.png?v=1793584519"
-    ],
-    "flavor": "Ten. Nine. Eight. Whoever is standing nearest. Good luck.",
-    "firstNight": 0,
-    "otherNight": 5,
-    "firstNightReminder": "",
-    "otherNightReminder": "At midnight, the Lipstick chooses a player: mark them KISSED. Show each of them the other's character. Neither can die tonight.",
-    "reminders": [
-      "Kissed"
-    ],
-    "remindersGlobal": [],
-    "setup": false
-  },
-  {
     "id": "karaokemachinenewyears",
     "name": "Karaoke Machine",
     "team": "townsfolk",
@@ -292,6 +272,26 @@
     "setup": false
   },
   {
+    "id": "lipsticknewyears",
+    "name": "Lipstick",
+    "team": "townsfolk",
+    "ability": "At midnight (night 3), choose a player: you each learn the other's character, and neither of you can die tonight.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/champagne-and-regrets/lipsticknewyears.png?v=1793584520",
+      "https://chasedcampus.github.io/botc-scripts/i/champagne-and-regrets/lipsticknewyears_flip.png?v=1793584519"
+    ],
+    "flavor": "Ten. Nine. Eight. Whoever is standing nearest. Good luck.",
+    "firstNight": 0,
+    "otherNight": 5,
+    "firstNightReminder": "",
+    "otherNightReminder": "At midnight, the Lipstick chooses a player: mark them KISSED. Show each of them the other's character. Neither can die tonight.",
+    "reminders": [
+      "Kissed"
+    ],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
     "id": "crackedphonenewyears",
     "name": "Cracked Phone",
     "team": "outsider",
@@ -307,26 +307,6 @@
     "otherNightReminder": "The Cracked Phone chooses a living player: mark them SENT. If the Cracked Phone doesn't nominate them tomorrow, they might die at dusk.",
     "reminders": [
       "Sent",
-      "Dead"
-    ],
-    "remindersGlobal": [],
-    "setup": false
-  },
-  {
-    "id": "pottedfernnewyears",
-    "name": "Potted Fern",
-    "team": "outsider",
-    "ability": "At midnight (night 3), if no one has nominated you yet, you die.",
-    "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/champagne-and-regrets/pottedfernnewyears.png?v=1793584519",
-      "https://chasedcampus.github.io/botc-scripts/i/champagne-and-regrets/pottedfernnewyears_flip.png?v=1793584519"
-    ],
-    "flavor": "In the corner since nine, waiting for anyone at all to notice.",
-    "firstNight": 0,
-    "otherNight": 8,
-    "firstNightReminder": "",
-    "otherNightReminder": "At midnight, if nobody has nominated the Potted Fern, they die.",
-    "reminders": [
       "Dead"
     ],
     "remindersGlobal": [],
@@ -385,6 +365,26 @@
     "setup": false
   },
   {
+    "id": "pottedfernnewyears",
+    "name": "Potted Fern",
+    "team": "outsider",
+    "ability": "At midnight (night 3), if no one has nominated you yet, you die.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/champagne-and-regrets/pottedfernnewyears.png?v=1793584519",
+      "https://chasedcampus.github.io/botc-scripts/i/champagne-and-regrets/pottedfernnewyears_flip.png?v=1793584519"
+    ],
+    "flavor": "In the corner since nine, waiting for anyone at all to notice.",
+    "firstNight": 0,
+    "otherNight": 8,
+    "firstNightReminder": "",
+    "otherNightReminder": "At midnight, if nobody has nominated the Potted Fern, they die.",
+    "reminders": [
+      "Dead"
+    ],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
     "id": "bartendernewyears",
     "name": "Bartender",
     "team": "minion",
@@ -403,26 +403,6 @@
     ],
     "remindersGlobal": [],
     "setup": false
-  },
-  {
-    "id": "hourglassnewyears",
-    "name": "Hourglass",
-    "team": "minion",
-    "ability": "On your first night, choose night 2 or night 4: midnight happens on that night instead of night 3, for every ability. [-1 Outsider]",
-    "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/champagne-and-regrets/hourglassnewyears.png?v=1793584519",
-      "https://chasedcampus.github.io/botc-scripts/i/champagne-and-regrets/hourglassnewyears_flip.png?v=1793584519"
-    ],
-    "flavor": "Somebody turned it over, and nobody in the room can say when.",
-    "firstNight": 1,
-    "otherNight": 0,
-    "firstNightReminder": "The Hourglass chooses night 2 or night 4: midnight falls on that night for every ability.",
-    "otherNightReminder": "",
-    "reminders": [
-      "Midnight tonight"
-    ],
-    "remindersGlobal": [],
-    "setup": true
   },
   {
     "id": "tequilashotnewyears",
@@ -468,26 +448,24 @@
     "setup": false
   },
   {
-    "id": "brokenbottlenewyears",
-    "name": "Broken Bottle",
-    "team": "demon",
-    "ability": "Each night*, choose a player: they die. After midnight (night 3), their living neighbours are also poisoned until dusk tomorrow.",
+    "id": "hourglassnewyears",
+    "name": "Hourglass",
+    "team": "minion",
+    "ability": "On your first night, choose night 2 or night 4: midnight happens on that night instead of night 3, for every ability. [-1 Outsider]",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/champagne-and-regrets/brokenbottlenewyears.png?v=1793584519",
-      "https://chasedcampus.github.io/botc-scripts/i/champagne-and-regrets/brokenbottlenewyears_flip.png?v=1793584519"
+      "https://chasedcampus.github.io/botc-scripts/i/champagne-and-regrets/hourglassnewyears.png?v=1793584519",
+      "https://chasedcampus.github.io/botc-scripts/i/champagne-and-regrets/hourglassnewyears_flip.png?v=1793584519"
     ],
-    "flavor": "It starts with one crack. By morning everyone nearby is feeling it.",
-    "firstNight": 0,
-    "otherNight": 6,
-    "firstNightReminder": "",
-    "otherNightReminder": "The Broken Bottle chooses a player: they die. After midnight, mark their living neighbours POISONED until dusk tomorrow.",
+    "flavor": "Somebody turned it over, and nobody in the room can say when.",
+    "firstNight": 1,
+    "otherNight": 0,
+    "firstNightReminder": "The Hourglass chooses night 2 or night 4: midnight falls on that night for every ability.",
+    "otherNightReminder": "",
     "reminders": [
-      "Dead",
-      "Poisoned",
-      "Poisoned"
+      "Midnight tonight"
     ],
     "remindersGlobal": [],
-    "setup": false
+    "setup": true
   },
   {
     "id": "firecrackernewyears",
@@ -508,6 +486,28 @@
       "Counted",
       "Counted",
       "Dead"
+    ],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
+    "id": "brokenbottlenewyears",
+    "name": "Broken Bottle",
+    "team": "demon",
+    "ability": "Each night*, choose a player: they die. After midnight (night 3), their living neighbours are also poisoned until dusk tomorrow.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/champagne-and-regrets/brokenbottlenewyears.png?v=1793584519",
+      "https://chasedcampus.github.io/botc-scripts/i/champagne-and-regrets/brokenbottlenewyears_flip.png?v=1793584519"
+    ],
+    "flavor": "It starts with one crack. By morning everyone nearby is feeling it.",
+    "firstNight": 0,
+    "otherNight": 6,
+    "firstNightReminder": "",
+    "otherNightReminder": "The Broken Bottle chooses a player: they die. After midnight, mark their living neighbours POISONED until dusk tomorrow.",
+    "reminders": [
+      "Dead",
+      "Poisoned",
+      "Poisoned"
     ],
     "remindersGlobal": [],
     "setup": false
