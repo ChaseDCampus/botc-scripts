@@ -358,25 +358,6 @@
     "setup": false
   },
   {
-    "id": "puzzlesthatisarhap",
-    "name": "Puzzles",
-    "team": "outsider",
-    "ability": "Once per day, if an evil player is mad about being an evil character, they gain that character's ability until dusk tomorrow.",
-    "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/thats-a-rhap/puzzlesthatisarhap.png?v=1793855854",
-      "https://chasedcampus.github.io/botc-scripts/i/thats-a-rhap/puzzlesthatisarhap_flip.png?v=1793855854"
-    ],
-    "firstNight": 0,
-    "otherNight": 0,
-    "firstNightReminder": "",
-    "otherNightReminder": "",
-    "reminders": [
-      "Gains Ability"
-    ],
-    "remindersGlobal": [],
-    "setup": false
-  },
-  {
     "id": "jeffthatisarhap",
     "name": "Jeff",
     "team": "outsider",
@@ -415,6 +396,25 @@
       "Drunk",
       "Drunk",
       "Drunk"
+    ],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
+    "id": "puzzlesthatisarhap",
+    "name": "Puzzles",
+    "team": "outsider",
+    "ability": "Once per day, if an evil player is mad about being an evil character, they gain that character's ability until dusk tomorrow.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/thats-a-rhap/puzzlesthatisarhap.png?v=1793855854",
+      "https://chasedcampus.github.io/botc-scripts/i/thats-a-rhap/puzzlesthatisarhap_flip.png?v=1793855854"
+    ],
+    "firstNight": 0,
+    "otherNight": 0,
+    "firstNightReminder": "",
+    "otherNightReminder": "",
+    "reminders": [
+      "Gains Ability"
     ],
     "remindersGlobal": [],
     "setup": false
