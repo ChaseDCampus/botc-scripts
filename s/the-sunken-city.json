@@ -326,6 +326,26 @@
     ]
   },
   {
+    "id": "shipwreckatlantis",
+    "name": "Shipwreck",
+    "team": "outsider",
+    "ability": "If you die, the sea floods 2 players the next night.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/shipwreckatlantis.png?v=1796857099",
+      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/shipwreckatlantis_flip.png?v=1796857100"
+    ],
+    "flavor": "Somebody always says the reef is further out.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "firstNightReminder": "",
+    "otherNightReminder": "",
+    "reminders": [
+      "Rough seas"
+    ],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
     "id": "castawayatlantis",
     "name": "Castaway",
     "team": "outsider",
@@ -361,26 +381,6 @@
     "otherNightReminder": "",
     "reminders": [
       "Flooded"
-    ],
-    "remindersGlobal": [],
-    "setup": false
-  },
-  {
-    "id": "shipwreckatlantis",
-    "name": "Shipwreck",
-    "team": "outsider",
-    "ability": "If you die, the sea floods 2 players the next night.",
-    "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/shipwreckatlantis.png?v=1796857099",
-      "https://chasedcampus.github.io/botc-scripts/i/the-sunken-city/shipwreckatlantis_flip.png?v=1796857100"
-    ],
-    "flavor": "Somebody always says the reef is further out.",
-    "firstNight": 0,
-    "otherNight": 0,
-    "firstNightReminder": "",
-    "otherNightReminder": "",
-    "reminders": [
-      "Rough seas"
     ],
     "remindersGlobal": [],
     "setup": false
