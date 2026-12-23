@@ -3,7 +3,56 @@
     "id": "_meta",
     "name": "Familiar Fates: A Tale of Twins",
     "author": "Austin",
-    "almanac": "https://www.bloodstar.xyz/p/austinwendler/v/almanac.html"
+    "almanac": "https://www.bloodstar.xyz/p/austinwendler/v/almanac.html",
+    "firstNight": [
+      "dusk",
+      "minioninfo",
+      "demoninfo",
+      "damballaff",
+      "oniff",
+      "freyjaff",
+      "bartenderff",
+      "commodoreff",
+      "bardff",
+      "divaff",
+      "demonologistff",
+      "poetff",
+      "choreographerff",
+      "shamanff",
+      "seerff",
+      "seancerff",
+      "dawn"
+    ],
+    "otherNight": [
+      "dusk",
+      "sorcererff",
+      "damballaff",
+      "commodoreff",
+      "oniff",
+      "freyjaff",
+      "bartenderff",
+      "bardff",
+      "scholarff",
+      "dreamcatcherff",
+      "shapeshifterff",
+      "mayqueenff",
+      "odinff",
+      "lokiff",
+      "sniperff",
+      "barbarianff",
+      "necrodancerff",
+      "seancerff",
+      "vigilanteff",
+      "demonologistff",
+      "shamanff",
+      "seerff",
+      "choreographerff",
+      "occultistff",
+      "poetff",
+      "architectff",
+      "dawn"
+    ],
+    "logo": "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/_logo.png?v=1798039617"
   },
   {
     "id": "bardff",
@@ -15,8 +64,8 @@
       "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/bardff_flip.png?v=1796951272"
     ],
     "flavor": "O Sing me a song of sadness, then sing me a song of glee...sing me a song of treachery, of murder first degree. ♪",
-    "firstNight": 16,
-    "otherNight": 8,
+    "firstNight": 8,
+    "otherNight": 7,
     "firstNightReminder": "Show the Bard a false statement.",
     "otherNightReminder": "If the Bard's statement became true, the Bard dies.",
     "reminders": [
@@ -34,7 +83,7 @@
       "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/divaff_flip.png?v=1796951273"
     ],
     "flavor": "Don't fret -- I won't dig up your past anymore than I must. The spotlight they put on you, it's quite warm, wouldn't you say?",
-    "firstNight": 17,
+    "firstNight": 9,
     "otherNight": 0,
     "firstNightReminder": "Show the Diva the highest number of Townsfolk seated next to each other.",
     "reminders": []
@@ -49,8 +98,8 @@
       "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/demonologistff_flip.png?v=1796951272"
     ],
     "flavor": "beep...beep...BEEEEEEEEEEEEEEEP.... *muffled static*",
-    "firstNight": 18,
-    "otherNight": 20,
+    "firstNight": 10,
+    "otherNight": 19,
     "firstNightReminder": "Show the Demonologist a not-in-play Demon character token.",
     "otherNightReminder": "If the Demon changed character type, wake the Demonologist and tell them.",
     "reminders": [
@@ -67,8 +116,8 @@
       "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/commodoreff_flip.png?v=1796951272"
     ],
     "flavor": "Way hay, and up she rises, early in the morning! Early in the morning she does rise, whoa ho!",
-    "firstNight": 15,
-    "otherNight": 4,
+    "firstNight": 7,
+    "otherNight": 3,
     "firstNightReminder": "The Commodore chooses a living player: mark either the Commodore or that player REVERSED.",
     "otherNightReminder": "The Commodore chooses a living player: mark either the Commodore or that player REVERSED.",
     "reminders": [
@@ -86,8 +135,8 @@
       "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/seerff_flip.png?v=1796951272"
     ],
     "flavor": "Every single thing I thought I knew has fallen out of view - is it blindness I'm condemned to?",
-    "firstNight": 22,
-    "otherNight": 22,
+    "firstNight": 14,
+    "otherNight": 21,
     "firstNightReminder": "Show the Seer the character type of the first player in their chain.",
     "otherNightReminder": "Show the Seer the character type of the next player(s) clockwise in their chain.",
     "reminders": [],
@@ -103,8 +152,8 @@
       "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/choreographerff_flip.png?v=1796951273"
     ],
     "flavor": "Bravo, my friend, bravo! This crowd, they've not seen such a performance in ages. Astounding, brilliant, breathtaking, truly.",
-    "firstNight": 20,
-    "otherNight": 23,
+    "firstNight": 12,
+    "otherNight": 22,
     "firstNightReminder": "Show the Choreographer today's secret word or phrase.",
     "otherNightReminder": "Show the Choreographer today's secret word or phrase.",
     "reminders": [
@@ -120,8 +169,8 @@
       "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/shamanff.png?v=1796951272",
       "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/shamanff_flip.png?v=1796951272"
     ],
-    "firstNight": 21,
-    "otherNight": 21,
+    "firstNight": 13,
+    "otherNight": 20,
     "firstNightReminder": "The Shaman chooses a player not yet chosen: mark them CHOSEN.",
     "otherNightReminder": "The Shaman chooses a player not yet chosen: mark them CHOSEN.",
     "reminders": [
@@ -139,7 +188,7 @@
     ],
     "flavor": "It's all in my design. These projections are not merely speculation, but His will realized. Can't you see?",
     "firstNight": 0,
-    "otherNight": 26,
+    "otherNight": 25,
     "otherNightReminder": "The Architect points clockwise or counter-clockwise: a player the Demon chooses tonight moves one seat that way.",
     "reminders": []
   },
@@ -154,7 +203,7 @@
     ],
     "flavor": "If our life is but a spark in the eyes of Gods, let us blind them at least once.",
     "firstNight": 0,
-    "otherNight": 9,
+    "otherNight": 8,
     "otherNightReminder": "Wake the Scholar: they answer today's question. If wrong, they die.",
     "reminders": []
   },
@@ -169,7 +218,7 @@
     ],
     "flavor": "ENDTHING-ABA-KINGLIGHT-CH-OLDLIGHT-THEMKIN-O-CH. THINKFLOW-ABA-DREAM-UNCONTAIN-THIR-UNGROWTH-ENDLIFE.",
     "firstNight": 0,
-    "otherNight": 2,
+    "otherNight": 1,
     "otherNightReminder": "If the Sorcerer was mad about a not-in-play character today, they might become it: wake them and show the new character token.",
     "reminders": []
   },
@@ -184,7 +233,7 @@
     ],
     "flavor": "These petals...so white. Do you see them too, watching me from wherever you are? Perhaps dreams aren't such bad things after all...",
     "firstNight": 0,
-    "otherNight": 10,
+    "otherNight": 9,
     "otherNightReminder": "The Dreamcatcher may choose a player: if good, they die (and keep their ability while the Dreamcatcher lives).",
     "reminders": [
       "Dead"
@@ -216,8 +265,8 @@
       "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/poetff_flip.png?v=1796951273"
     ],
     "flavor": "The sunset showers her in light and fractures into sparkling rays but the people all fall silent when her golden veil escapes. She reaches out to grab it as it fades beneath her eyes and starts to resent the stars that slowly pierce the night...",
-    "firstNight": 19,
-    "otherNight": 25,
+    "firstNight": 11,
+    "otherNight": 24,
     "firstNightReminder": "Show the Poet their secret word or phrase.",
     "otherNightReminder": "Nod if a Minion said the Poet's secret word or phrase publicly today.",
     "reminders": [
@@ -235,7 +284,7 @@
     ],
     "flavor": "Hmmm...tiny thing. Far you climb to get here.",
     "firstNight": 0,
-    "otherNight": 16,
+    "otherNight": 15,
     "otherNightReminder": "If the Demon attacked the Barbarian for the 1st time, they do not die: they choose a player. If evil, their ability is refreshed.",
     "reminders": [
       "No Ability"
@@ -250,8 +299,8 @@
       "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/bartenderff.png?v=1796951273",
       "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/bartenderff_flip.png?v=1796951272"
     ],
-    "firstNight": 14,
-    "otherNight": 7,
+    "firstNight": 6,
+    "otherNight": 6,
     "firstNightReminder": "Mark a player DRUNK. Wake the Bartender: point to the drunk player.",
     "otherNightReminder": "Move the DRUNK reminder to a player. If the Bartender is alive, wake them: point to the drunk player.",
     "reminders": [
@@ -296,7 +345,7 @@
     ],
     "flavor": "Tick...tick...tick...tick...",
     "firstNight": 0,
-    "otherNight": 24,
+    "otherNight": 23,
     "otherNightReminder": "If no Outsiders live, all but 3 players die.",
     "reminders": [],
     "setup": true,
@@ -319,7 +368,7 @@
     ],
     "flavor": "Have you met them, my former legion? Their bodies all shambling around, so mindless and empty. And I'm still alive to witness their pathetic demise. Ahhh, fate can be such a wonderful thing!",
     "firstNight": 0,
-    "otherNight": 19,
+    "otherNight": 18,
     "otherNightReminder": "If no Minions live, wake the Vigilante: they become an evil Minion.",
     "reminders": []
   },
@@ -332,8 +381,8 @@
       "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/seancerff.png?v=1796951272",
       "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/seancerff_flip.png?v=1796951272"
     ],
-    "firstNight": 23,
-    "otherNight": 18,
+    "firstNight": 15,
+    "otherNight": 17,
     "firstNightReminder": "Wake the Demon: show them the Seancer's ability.",
     "otherNightReminder": "If the Seancer was executed, their ability might act tonight.",
     "reminders": [
@@ -350,8 +399,8 @@
       "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/oniff_flip.png?v=1796951272"
     ],
     "flavor": "Sinners pull saints into their thrall 'til ages past and kingdom's fall, and caps and crowns may turn to dust, but the Mighty Oni readjusts.",
-    "firstNight": 12,
-    "otherNight": 5,
+    "firstNight": 4,
+    "otherNight": 4,
     "firstNightReminder": "The Oni chooses a player: mark them REVERSED (or POISONED if reversing has no effect).",
     "otherNightReminder": "The Oni chooses a player: mark them REVERSED (or POISONED if reversing has no effect).",
     "reminders": [
@@ -370,8 +419,8 @@
       "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/freyjaff_flip.png?v=1796951272"
     ],
     "flavor": "Do I seem prisoner here? If so, it's not by any choice but my own. These bindings about me -- you see -- I've chosen to erect. I shall not falter.",
-    "firstNight": 13,
-    "otherNight": 6,
+    "firstNight": 5,
+    "otherNight": 5,
     "firstNightReminder": "The Freyja chooses a player and a character: mark them MISREGISTERED.",
     "otherNightReminder": "The Freyja chooses a player and a character: mark them MISREGISTERED.",
     "reminders": [
@@ -389,8 +438,8 @@
       "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/damballaff_flip.png?v=1796951272"
     ],
     "flavor": "Can't do anything right, can you lot? Come, give it here now. I'll do it myself.",
-    "firstNight": 11,
-    "otherNight": 3,
+    "firstNight": 3,
+    "otherNight": 2,
     "firstNightReminder": "The Damballa chooses 2 players: swap their characters until dusk.",
     "otherNightReminder": "The Damballa chooses 2 players: swap their characters until dusk.",
     "reminders": [
@@ -408,7 +457,7 @@
     ],
     "flavor": "Any victory against death is always temporary. Know this, and you'll know peace.",
     "firstNight": 0,
-    "otherNight": 15,
+    "otherNight": 14,
     "otherNightReminder": "If an evil player died today or tonight, the Sniper chooses a player: they die.",
     "reminders": [
       "Dead",
@@ -427,7 +476,7 @@
     ],
     "flavor": "Dance and die, and live forever. ♪ Come on, sing along now! Dance and die, and live forever. Dance and die... ♪",
     "firstNight": 0,
-    "otherNight": 17,
+    "otherNight": 16,
     "otherNightReminder": "If the Necrodancer was executed today for the 1st time, they choose a player: that player gains the ability.",
     "reminders": [
       "Does Not Die",
@@ -446,7 +495,7 @@
     ],
     "flavor": "On this, the day of our deity of reciprocity, we gather to give special thanks to our treasured Sun. As an offering for our Father, we will today surrender nine *human* lives. As Hårga takes, so Hårga also gives. Thus, for every newblood sacrificed, we will dedicate one of our own.",
     "firstNight": 0,
-    "otherNight": 12,
+    "otherNight": 11,
     "otherNightReminder": "The May Queen chooses a player: if they are a Townsfolk, they die.",
     "reminders": [
       "is the Demon",
@@ -465,7 +514,7 @@
     ],
     "flavor": "Fighting for \"honor\" or \"loyalty\"? You may as well be fighting for dust. If you want to kill, do it for your own sake.",
     "firstNight": 0,
-    "otherNight": 13,
+    "otherNight": 12,
     "otherNightReminder": "The Odin chooses 2 players: if at least 1 is evil, both die; otherwise 1 dies.",
     "reminders": [
       "Dead"
@@ -482,7 +531,7 @@
       "https://chasedcampus.github.io/botc-scripts/i/familiar-fates/shapeshifterff_flip.png?v=1796951272"
     ],
     "firstNight": 0,
-    "otherNight": 11,
+    "otherNight": 10,
     "otherNightReminder": "The Shapeshifter chooses a player: they die. If the Shapeshifter chose themselves, a Minion becomes a different Demon and Minions may choose new Minion characters.",
     "reminders": [
       "Safe"
@@ -499,7 +548,7 @@
     ],
     "flavor": "Wanderers seeking death: welcome. May you find swift end upon our claws. Know that there is no place we cannot see within these walls.",
     "firstNight": 0,
-    "otherNight": 14,
+    "otherNight": 13,
     "otherNightReminder": "Resolve the Loki's Minion abilities: a player might die for each time the Loki woke.",
     "reminders": [
       "Dead"
