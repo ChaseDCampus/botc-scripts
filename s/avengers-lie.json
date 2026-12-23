@@ -196,26 +196,6 @@
     "setup": false
   },
   {
-    "id": "captainmarvelavengerslie",
-    "name": "Captain Marvel",
-    "team": "townsfolk",
-    "ability": "From night 3 onwards, each night choose a player (not yourself): they cannot die tonight.",
-    "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/avengers-lie/captainmarvelavengerslie.png?v=1793575451",
-      "https://chasedcampus.github.io/botc-scripts/i/avengers-lie/captainmarvelavengerslie_flip.png?v=1793575450"
-    ],
-    "flavor": "Late, as ever, with a very good excuse.",
-    "firstNight": 0,
-    "otherNight": 3,
-    "firstNightReminder": "",
-    "otherNightReminder": "From night 3 onwards, Captain Marvel chooses a player other than themselves: mark them SHIELDED. They cannot die tonight.",
-    "reminders": [
-      "Shielded"
-    ],
-    "remindersGlobal": [],
-    "setup": false
-  },
-  {
     "id": "thoravengerslie",
     "name": "Thor",
     "team": "townsfolk",
@@ -297,21 +277,21 @@
     "setup": false
   },
   {
-    "id": "punisheravengerslie",
-    "name": "Punisher",
-    "team": "outsider",
-    "ability": "On night 2, you must choose a player: they die. If they are good, you die too.",
+    "id": "captainmarvelavengerslie",
+    "name": "Captain Marvel",
+    "team": "townsfolk",
+    "ability": "From night 3 onwards, each night choose a player (not yourself): they cannot die tonight.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/avengers-lie/punisheravengerslie.png?v=1793575450",
-      "https://chasedcampus.github.io/botc-scripts/i/avengers-lie/punisheravengerslie_flip.png?v=1793575450"
+      "https://chasedcampus.github.io/botc-scripts/i/avengers-lie/captainmarvelavengerslie.png?v=1793575451",
+      "https://chasedcampus.github.io/botc-scripts/i/avengers-lie/captainmarvelavengerslie_flip.png?v=1793575450"
     ],
-    "flavor": "He doesn't do trials, and he doesn't do second opinions.",
+    "flavor": "Late, as ever, with a very good excuse.",
     "firstNight": 0,
-    "otherNight": 7,
+    "otherNight": 3,
     "firstNightReminder": "",
-    "otherNightReminder": "On night 2, the Punisher chooses a player: they die. If that player is good, the Punisher dies too.",
+    "otherNightReminder": "From night 3 onwards, Captain Marvel chooses a player other than themselves: mark them SHIELDED. They cannot die tonight.",
     "reminders": [
-      "Dead"
+      "Shielded"
     ],
     "remindersGlobal": [],
     "setup": false
@@ -380,6 +360,26 @@
     "otherNight": 0,
     "firstNightReminder": "",
     "otherNightReminder": "",
+    "reminders": [
+      "Dead"
+    ],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
+    "id": "punisheravengerslie",
+    "name": "Punisher",
+    "team": "outsider",
+    "ability": "On night 2, you must choose a player: they die. If they are good, you die too.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/avengers-lie/punisheravengerslie.png?v=1793575450",
+      "https://chasedcampus.github.io/botc-scripts/i/avengers-lie/punisheravengerslie_flip.png?v=1793575450"
+    ],
+    "flavor": "He doesn't do trials, and he doesn't do second opinions.",
+    "firstNight": 0,
+    "otherNight": 7,
+    "firstNightReminder": "",
+    "otherNightReminder": "On night 2, the Punisher chooses a player: they die. If that player is good, the Punisher dies too.",
     "reminders": [
       "Dead"
     ],
