@@ -205,6 +205,24 @@
     "setup": false
   },
   {
+    "id": "jackolanternallhallowseve",
+    "name": "Jack-o'-Lantern",
+    "team": "townsfolk",
+    "ability": "If the Demon attacks one of your living neighbours, you die instead.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/all-hallows-eve/jackolanternallhallowseve.png?v=1793501022",
+      "https://chasedcampus.github.io/botc-scripts/i/all-hallows-eve/jackolanternallhallowseve_flip.png?v=1793501022"
+    ],
+    "flavor": "Carved to keep the spirits off the porch. Nobody said it would survive the night.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "firstNightReminder": "",
+    "otherNightReminder": "",
+    "reminders": [],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
     "id": "monsterallhallowseve",
     "name": "Monster",
     "team": "townsfolk",
@@ -229,24 +247,6 @@
     ]
   },
   {
-    "id": "jackolanternallhallowseve",
-    "name": "Jack-o'-Lantern",
-    "team": "townsfolk",
-    "ability": "If the Demon attacks one of your living neighbours, you die instead.",
-    "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/all-hallows-eve/jackolanternallhallowseve.png?v=1793501022",
-      "https://chasedcampus.github.io/botc-scripts/i/all-hallows-eve/jackolanternallhallowseve_flip.png?v=1793501022"
-    ],
-    "flavor": "Carved to keep the spirits off the porch. Nobody said it would survive the night.",
-    "firstNight": 0,
-    "otherNight": 0,
-    "firstNightReminder": "",
-    "otherNightReminder": "",
-    "reminders": [],
-    "remindersGlobal": [],
-    "setup": false
-  },
-  {
     "id": "blackcatallhallowseve",
     "name": "Black Cat",
     "team": "townsfolk",
@@ -263,24 +263,6 @@
     "reminders": [
       "Bad luck"
     ],
-    "remindersGlobal": [],
-    "setup": false
-  },
-  {
-    "id": "scarecrowallhallowseve",
-    "name": "Scarecrow",
-    "team": "townsfolk",
-    "ability": "Minions can't choose you or your living neighbours at night.",
-    "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/all-hallows-eve/scarecrowallhallowseve.png?v=1793501022",
-      "https://chasedcampus.github.io/botc-scripts/i/all-hallows-eve/scarecrowallhallowseve_flip.png?v=1793501022"
-    ],
-    "flavor": "It has never once caught a crow. It has, however, frightened several Minions.",
-    "firstNight": 0,
-    "otherNight": 0,
-    "firstNightReminder": "",
-    "otherNightReminder": "",
-    "reminders": [],
     "remindersGlobal": [],
     "setup": false
   },
@@ -305,22 +287,20 @@
     "setup": false
   },
   {
-    "id": "werewolfallhallowseve",
-    "name": "Werewolf",
-    "team": "outsider",
-    "ability": "On night 3, you turn evil. You learn who the Demon is, and they learn who you are.",
+    "id": "scarecrowallhallowseve",
+    "name": "Scarecrow",
+    "team": "townsfolk",
+    "ability": "Minions can't choose you or your living neighbours at night.",
     "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/all-hallows-eve/werewolfallhallowseve.png?v=1793501022",
-      "https://chasedcampus.github.io/botc-scripts/i/all-hallows-eve/werewolfallhallowseve_flip.png?v=1793501022"
+      "https://chasedcampus.github.io/botc-scripts/i/all-hallows-eve/scarecrowallhallowseve.png?v=1793501022",
+      "https://chasedcampus.github.io/botc-scripts/i/all-hallows-eve/scarecrowallhallowseve_flip.png?v=1793501022"
     ],
-    "flavor": "Perfectly lovely for two nights a month. Please plan accordingly.",
+    "flavor": "It has never once caught a crow. It has, however, frightened several Minions.",
     "firstNight": 0,
-    "otherNight": 7,
+    "otherNight": 0,
     "firstNightReminder": "",
-    "otherNightReminder": "If it is night 3, wake the Werewolf: show the YOU ARE token and thumbs down, then point to the Demon. Wake the Demon and point to the Werewolf. Mark EVIL.",
-    "reminders": [
-      "Evil"
-    ],
+    "otherNightReminder": "",
+    "reminders": [],
     "remindersGlobal": [],
     "setup": false
   },
@@ -380,6 +360,26 @@
     "otherNightReminder": "",
     "reminders": [
       "Drunk"
+    ],
+    "remindersGlobal": [],
+    "setup": false
+  },
+  {
+    "id": "werewolfallhallowseve",
+    "name": "Werewolf",
+    "team": "outsider",
+    "ability": "On night 3, you turn evil. You learn who the Demon is, and they learn who you are.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/all-hallows-eve/werewolfallhallowseve.png?v=1793501022",
+      "https://chasedcampus.github.io/botc-scripts/i/all-hallows-eve/werewolfallhallowseve_flip.png?v=1793501022"
+    ],
+    "flavor": "Perfectly lovely for two nights a month. Please plan accordingly.",
+    "firstNight": 0,
+    "otherNight": 7,
+    "firstNightReminder": "",
+    "otherNightReminder": "If it is night 3, wake the Werewolf: show the YOU ARE token and thumbs down, then point to the Demon. Wake the Demon and point to the Werewolf. Mark EVIL.",
+    "reminders": [
+      "Evil"
     ],
     "remindersGlobal": [],
     "setup": false
