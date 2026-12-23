@@ -217,24 +217,6 @@
     "setup": false
   },
   {
-    "id": "whistlemilkandfire",
-    "name": "Whistle",
-    "team": "townsfolk",
-    "ability": "If a player turns evil, that night you learn how many steps they are from the Demon.",
-    "image": [
-      "https://chasedcampus.github.io/botc-scripts/i/milk-and-fire/whistlemilkandfire.png?v=1793491497",
-      "https://chasedcampus.github.io/botc-scripts/i/milk-and-fire/whistlemilkandfire_flip.png?v=1793491497"
-    ],
-    "flavor": "One sharp blast and the whole yard freezes.",
-    "firstNight": 0,
-    "otherNight": 14,
-    "firstNightReminder": "",
-    "otherNightReminder": "If a player turned evil since dawn, give a finger signal: their distance in steps from the Demon.",
-    "reminders": [],
-    "remindersGlobal": [],
-    "setup": false
-  },
-  {
     "id": "shepherdmilkandfire",
     "name": "Shepherd",
     "team": "townsfolk",
@@ -275,6 +257,24 @@
         "name": "bag-duplicate"
       }
     ]
+  },
+  {
+    "id": "whistlemilkandfire",
+    "name": "Whistle",
+    "team": "townsfolk",
+    "ability": "If a player turns evil, that night you learn how many steps they are from the Demon.",
+    "image": [
+      "https://chasedcampus.github.io/botc-scripts/i/milk-and-fire/whistlemilkandfire.png?v=1793491497",
+      "https://chasedcampus.github.io/botc-scripts/i/milk-and-fire/whistlemilkandfire_flip.png?v=1793491497"
+    ],
+    "flavor": "One sharp blast and the whole yard freezes.",
+    "firstNight": 0,
+    "otherNight": 14,
+    "firstNightReminder": "",
+    "otherNightReminder": "If a player turned evil since dawn, give a finger signal: their distance in steps from the Demon.",
+    "reminders": [],
+    "remindersGlobal": [],
+    "setup": false
   },
   {
     "id": "chiselmilkandfire",
